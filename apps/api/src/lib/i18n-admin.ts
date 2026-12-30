@@ -17,7 +17,8 @@ import type { AppCtx } from "../context.js";
 import type { ResourceDef } from "../routes/admin-resources.js";
 
 type Row = Record<string, unknown>;
-const LANG = process.env.DEFAULT_LANG ?? "vi-VN";
+// Keep admin CRUD overlays aligned with the API XML templates and game server.
+const LANG = process.env.DEFAULT_LANG ?? "pt-BR";
 
 /** Adds the pt-BR overlay (+ `__original`) to every translatable column of `rows`, keyed by `pkCol`. No-op for
  *  resources without `translatable` or an empty row set. */
