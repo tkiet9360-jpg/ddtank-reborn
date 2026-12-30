@@ -21,7 +21,9 @@ jobs:
       - name: Checkout source and LFS assets
         uses: actions/checkout@v4
         with:
-          lfs: true
+          lfs: false
+      - name: Note LFS asset limitation
+        run: echo "Git LFS download is skipped because the repository has exceeded its Git LFS budget; source validation continues without binary assets."
       - name: Set up Node.js 24
         uses: actions/setup-node@v4
         with:
