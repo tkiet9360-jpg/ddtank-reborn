@@ -1,0 +1,44 @@
+name: DDTank Reborn feature validation
+
+on:
+  push:
+    branches:
+      - feature/vietnamese-localization
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ddtank-feature-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout source and LFS assets
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Enable pnpm
+        run: corepack enable
+      - name: Install workspace dependencies
+        run: |
+          printf "\n  '@embedded-postgres/linux-x64': false\n" >> pnpm-workspace.yaml
+          pnpm install --frozen-lockfile
+      - name: Validate project setup scripts
+        run: node --test scripts/pixi.test.mjs
+      - name: Typecheck server, API, website and admin
+        run: pnpm typecheck
+      - name: Typecheck PixiJS client
+        run: pnpm typecheck:client
+      - name: Build PixiJS client
+        run: pnpm --filter @ddt/client build
+      - name: Run workspace tests
+        run: pnpm test
