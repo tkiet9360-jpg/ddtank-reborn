@@ -9,14 +9,21 @@ This branch starts the Vietnamese build without changing the original Gunny 4.1 
 - API-generated game template XML uses the same `DEFAULT_LANG` value, so it does not silently replace those database values with PT-BR.
 - To test another locale, set the same `DEFAULT_LANG` in both `apps/game/.env` and `apps/api/.env`. Set `LANGUAGE_FILE` in `apps/game/.env` if the server-message catalog is stored at a different path.
 
+## Current client, website, and admin status
+
+- Shared React UI now supports a `vi` locale, persists the selected locale, and exposes VI / PT / EN switching.
+- Website and admin dictionaries now contain an initial Vietnamese translation layer for navigation, authentication, common actions, dashboards, events, quests, dungeons, items, NPCs, and asset management.
+- Untranslated website/admin keys still fall back to the original PT-BR strings. This is an intentional safe fallback, not a claim of complete translation.
+- `apps/api/src/lib/i18n-admin.ts` now reads/writes the locale selected by `DEFAULT_LANG` (default `vi-VN`) instead of always using PT-BR.
+- `apps/api/assets/flash/ui/vietnam/language.txt` is still PT-BR despite the legacy `vietnam` folder name. It needs a complete Vietnamese translation while preserving every key, placeholder (`{0}`, `{1}`), and HTML tag.
+
 ## Remaining work — do not call the game fully translated yet
 
-The client and site still contain Portuguese/English layers:
-
-1. `apps/api/assets/flash/ui/vietnam/language.txt` is currently PT-BR despite the legacy `vietnam` folder name. It must be translated to Vietnamese while preserving every key, placeholder (`{0}`, `{1}`), and HTML tag.
-2. `apps/web/src/i18n.ts` and the admin UI need a real `vi-VN` locale and a language selector.
-3. Text baked into SWF images, static SWF TextFields, and XML overlays needs a separate audit and visual review.
-4. The current DB seed already contains Vietnamese source values, but all DB text tables need a coverage audit before the Vietnamese build can be considered complete.
+1. Translate all 3,519 client language entries into Vietnamese, preserving keys, placeholders, markup, and formatting tokens.
+2. Complete all website/admin dictionary keys; the current Vietnamese dictionaries are partial and use PT-BR fallback.
+3. Apply and visually verify the existing Vietnamese static XML overlays under `research/i18n/static-xml-vn/`.
+4. Audit and translate text baked into SWF images and static SWF TextFields. Existing Vietnamese audit files under `research/i18n/` are research inputs, not proof that all assets are patched.
+5. Audit all database text tables and add reviewed `vi-VN` translation rows where the raw seed is not already Vietnamese.
 
 ## Safety rules
 
