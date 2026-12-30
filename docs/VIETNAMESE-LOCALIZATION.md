@@ -15,7 +15,8 @@ This branch starts the Vietnamese build without changing the original Gunny 4.1 
 - Website and admin dictionaries now contain an initial Vietnamese translation layer for navigation, authentication, common actions, dashboards, events, quests, dungeons, items, NPCs, and asset management.
 - Untranslated website/admin keys still fall back to the original PT-BR strings. This is an intentional safe fallback, not a claim of complete translation.
 - `apps/api/src/lib/i18n-admin.ts` now reads/writes the locale selected by `DEFAULT_LANG` (default `vi-VN`) instead of always using PT-BR.
-- `apps/api/assets/flash/ui/vietnam/language.txt` is still PT-BR despite the legacy `vietnam` folder name. It needs a complete Vietnamese translation while preserving every key, placeholder (`{0}`, `{1}`), and HTML tag.
+- Added `data/i18n/vi-VN/client-language.txt` as the Vietnamese source catalog and applied its first 116 reviewed entries to `apps/api/assets/flash/ui/vietnam/language.txt`.
+- The client catalog contains 3,520 key/value entries; 3,404 entries remain untranslated. Untranslated entries still retain the previous PT-BR text as a safe fallback, so the game is not fully Vietnamese yet.
 
 ## Remaining work — do not call the game fully translated yet
 
