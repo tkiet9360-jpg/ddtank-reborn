@@ -1,122 +1,122 @@
-AlertDialog.Error:Erro
-AlertDialog.Info:Lembrete
-Crazytank.ONLY_ONE_CLIENT:Só uma conta pode ser aberta por vez!
-CrazyTank.CLOSE_OTHER_CLIENT:Fechando outras contas…
-BaseStateCreator.LoadingTip: Carregando…
+AlertDialog.Error:Lỗi
+AlertDialog.Info:Thông báo
+Crazytank.ONLY_ONE_CLIENT:Mỗi lần chỉ được mở một tài khoản trò chơi!
+CrazyTank.CLOSE_OTHER_CLIENT:Đang đóng các tài khoản khác…
+BaseStateCreator.LoadingTip:Đang tải…
 Tank.auctionHouse.view.BaseStripView.Font:Arial Unicode MS
-ok:Confirmar
-get:Coletar
-sure:Aceitar
-modify:Alterar
-close:Fechar
-clear:Excluir
-cancel:Cancelar
-money:Cupons
-gift:Moedas grátis
-gold:Moedas de Ouro
-ddtMoney:Pontos de presente
-medal:Medalhas
-alert:Aviso:
-load:Carregando
-fail:Falhou
-second:Segundos
-yes:sim
-no:não
-tips:aviso
-ddt.ConnectServerError:Falha na coneção ao servidor!
-tank.trainer.Welcome:    Oi, <font color='#a4ee91'><b>{0}</b></font> Para que você se familiarize mais rapidamente com o jogo,preparamos especialmente para você<font color='#DC801B'><b> 30 segundos</b></font> um tutorial de treinamento,completando o tutorial você pode adquirir um monte de <font color='#DC801B'><b> recompensas </b></font>!!
-weekly.magazineTitle:DDJornal
-weekly.magazineDailyNextGetDate:Você já recebeu o presente diários, poderá receber outra depois do {0}mês{1}dia ás 24:00
-ddt.StartupResourceLoader.Error.LoadModuleError:Carregamento {0} falhou!
-chat.FastReplyCustomCountLimit:Já atingiu o limite máximo de frases no  Chat Personalizado.
-chat.FastReplyCustomTextLengthLimit:O número máximo de caracteres é 20 por cada frase no Chat Personalizado.
-chat.FastReplyDefaultStr:<Padrão>
-chat.fastRepley.Message0:Eu estou só de passagem
-chat.fastRepley.Message1:Mesmo aqui conseguiu me golpear, ai que dor~
-chat.fastRepley.Message2:Não me subestime, posso virar muito perigoso!
-chat.fastRepley.Message3:Preparar! Partida 3,2,1!
-chat.fastRepley.Message4:Vou te jogar uma praga!não vai acertar!não vai acertar!
-wrongUnit:Unidade errada
-ServerLinkError:Não é possível conectar o servidor no momento
-core.MarriedTipLatterTextHusband:Marido de {0}
-core.MarriedTipLatterTextWife:Mulher de {0}
+ok:Xác nhận
+get:Nhận
+sure:Đồng ý
+modify:Sửa
+close:Đóng
+clear:Xóa
+cancel:Hủy
+money:Phiếu
+gift:Xu miễn phí
+gold:Vàng
+ddtMoney:Điểm quà tặng
+medal:Huy chương
+alert:Thông báo:
+load:Đang tải
+fail:Thất bại
+second:Giây
+yes:Có
+no:Không
+tips:Mẹo
+ddt.ConnectServerError:Không thể kết nối đến máy chủ!
+tank.trainer.Welcome:    Xin chào, <font color='#a4ee91'><b>{0}</b></font>! Để bạn nhanh chóng làm quen với trò chơi, chúng tôi đã chuẩn bị một bài hướng dẫn luyện tập đặc biệt kéo dài <font color='#DC801B'><b>30 giây</b></font>. Hoàn thành hướng dẫn để nhận thật nhiều <font color='#DC801B'><b>phần thưởng</b></font>!!
+weekly.magazineTitle:Báo tuần DDT
+weekly.magazineDailyNextGetDate:Bạn đã nhận quà hôm nay. Bạn có thể nhận lại vào lúc 24:00 ngày {1} tháng {0}.
+ddt.StartupResourceLoader.Error.LoadModuleError:Tải mô-đun {0} thất bại!
+chat.FastReplyCustomCountLimit:Bạn đã đạt giới hạn số câu trả lời nhanh tùy chỉnh.
+chat.FastReplyCustomTextLengthLimit:Mỗi câu trả lời nhanh tùy chỉnh tối đa 20 ký tự.
+chat.FastReplyDefaultStr:<Mặc định>
+chat.fastRepley.Message0:Tôi chỉ đi ngang qua thôi.
+chat.fastRepley.Message1:Đến đây mà cũng đánh trúng tôi, đau quá~
+chat.fastRepley.Message2:Đừng xem thường tôi, tôi có thể trở nên rất nguy hiểm!
+chat.fastRepley.Message3:Chuẩn bị! Trận đấu bắt đầu: 3, 2, 1!
+chat.fastRepley.Message4:Tôi nguyền rủa bạn! Bắn trượt đi! Bắn trượt đi!
+wrongUnit:Đơn vị không hợp lệ
+ServerLinkError:Hiện không thể kết nối đến máy chủ.
+core.MarriedTipLatterTextHusband:Chồng của {0}
+core.MarriedTipLatterTextWife:Vợ của {0}
 tank.game.danderStripTip.pow:POW
-core.crossZone.PrivateChatToUnable:Esta pessoa não está no mesmo servidor que você, por isso não é possível realizar uma conversa privada
-core.crossZone.ViewGoodInfoUnable:Itens não podem ser verificados em outros servidores.
-tank.auctionHouse.controller.AuctionHouseListError:Falha no carregamento da lista do Leilão
-tank.auctionHouse.view.AuctionBrowseView.sure: Você tem certeza de que quer leiloar este item?
-tank.auctionHouse.view.AuctionBrowseView.Auction:A oferta para este item foi menor que o preço pedido
-tank.auctionHouse.view.AuctionBrowseView.stipple:Cupons
-tank.auctionHouse.view.AuctionBrowseView.Your:Você não tem dinheiro suficiente
-tank.auctionHouse.view.AuctionBrowseView.buy:Você tem certeza que quer comprar este item pelo preço fixo?
-tank.auctionHouse.view.AuctionBrowseView.buction:Digite o valor do lance
-tank.auctionHouse.view.AuctionBrowseView.input:Digitar
-tank.auctionHouse.view.AuctionBuyView.Auction:O preço de oferta deve ser maior que o preço base mais a quantidade mínima acrescentada de outra oferta
-tank.auctionHouse.view.AuctionBuyView.Your:Você não tem dinheiro suficiente
-tank.auctionHouse.view.AuctionBuyView.price:Preço de licitação:
-tank.auctionHouse.view.AuctionBuyView.less:O preço de oferta deve ser maior que o preço base mais a quantidade mínima acrescentada de outra oferta
-tank.auctionHouse.view.AuctionCellView.Object:O item expirou
-tank.auctionHouse.view.AuctionCellView.Sale:O item é limitado, não pode ser leiloado
-tank.auctionHouse.view.AuctionDragInArea.this:O item expirou
-tank.auctionHouse.view.AuctionRightView.Object:Itens
-tank.auctionHouse.view.AuctionRightView.Total:(Total
-tank.auctionHouse.view.AuctionSellLeftView.Choose:Por favor, escolha o item que você deseja leiloar
-tank.auctionHouse.view.AuctionSellLeftView.8h:8 horas
-tank.auctionHouse.view.AuctionSellLeftView.24h:24 horas
-tank.auctionHouse.view.AuctionSellLeftView.48h:48 horas
-tank.auctionHouse.view.AuctionSellLeftView.ChooseTwo:Por favor, escolha o item que você deseja leiloar
-tank.auctionHouse.view.AuctionSellLeftView.Price:Por favor, insira o preço base
-tank.auctionHouse.view.AuctionSellLeftView.PriceTwo:O preço fixo não pode ser menor ou igual ao preço base
-tank.auctionHouse.view.AuctionSellLeftView.storage:Moedas de ouro insuficientes para armazenamento do item
-tank.auctionHouse.view.AuctionSellView.cancel:Você tem certeza de que quer cancelar o leilão?
-tank.auctionHouse.view.AuctionSellView.Price:Este item já tem oferta
-tank.auctionHouse.view.AuctionSellView.Choose:Favor escolher o item a ser leiloado
-tank.auctionHouse.view.BagFrame.Choose:Por favor escolher os itens na mochila para o leilão
-tank.auctionHouse.view.BrowseLeftListView:Todos
-tank.auctionHouse.view.BrowseLeftMenuView.All:Todos
-tank.auctionHouse.view.BrowseLeftMenuView.Hairdressing:Beleza
-tank.auctionHouse.view.BrowseLeftMenuView.Arm:Equipamento
-tank.auctionHouse.view.BrowseLeftMenuView.Head:Jóias
-tank.auctionHouse.view.BrowseLeftMenuView.Prop:Itens
-tank.auctionHouse.view.BrowseLeftMenuView.Weapon:Arma
-choosecharacter.ChooseCharacterView.name:O apelido possui palavras inadequadas
-choosecharacter.ChooseCharacterView.space:O apelido não pode conter espaços
-choosecharacter.ChooseCharacterView.string:Há caracteres inválidos no apelido
-choosecharacter.ChooseCharacterView.input:Insira o apelido
-tank.RenameFrame.Consortia.FailWord:No nome há vocábulos inadequados
-tank.RenameFrame.Consortia.space:O nome não pode ser formado só de espaços vazios
-tank.RenameFrame.Consortia.string:No nome há caracteres inadequados
-tank.RenameFrame.Consortia.input:Por favor digite o nickname
-choosecharacter.ChooseSexPanel:Por favor, escolha o seu sexo
+core.crossZone.PrivateChatToUnable:Người này không ở cùng máy chủ với bạn nên không thể trò chuyện riêng.
+core.crossZone.ViewGoodInfoUnable:Không thể xem vật phẩm ở máy chủ khác.
+tank.auctionHouse.controller.AuctionHouseListError:Tải danh sách đấu giá thất bại.
+tank.auctionHouse.view.AuctionBrowseView.sure:Bạn có chắc muốn đưa vật phẩm này lên đấu giá không?
+tank.auctionHouse.view.AuctionBrowseView.Auction:Giá đấu hiện tại thấp hơn giá yêu cầu.
+tank.auctionHouse.view.AuctionBrowseView.stipple:Phiếu
+tank.auctionHouse.view.AuctionBrowseView.Your:Bạn không có đủ tiền.
+tank.auctionHouse.view.AuctionBrowseView.buy:Bạn có chắc muốn mua vật phẩm này với giá cố định không?
+tank.auctionHouse.view.AuctionBrowseView.buction:Nhập giá đấu
+tank.auctionHouse.view.AuctionBrowseView.input:Nhập
+tank.auctionHouse.view.AuctionBuyView.Auction:Giá đấu phải cao hơn giá khởi điểm cộng với mức tăng tối thiểu so với lượt đấu trước.
+tank.auctionHouse.view.AuctionBuyView.Your:Bạn không có đủ tiền.
+tank.auctionHouse.view.AuctionBuyView.price:Giá đấu:
+tank.auctionHouse.view.AuctionBuyView.less:Giá đấu phải cao hơn giá khởi điểm cộng với mức tăng tối thiểu so với lượt đấu trước.
+tank.auctionHouse.view.AuctionCellView.Object:Vật phẩm đã hết hạn.
+tank.auctionHouse.view.AuctionCellView.Sale:Vật phẩm bị giới hạn, không thể đem đấu giá.
+tank.auctionHouse.view.AuctionDragInArea.this:Vật phẩm đã hết hạn.
+tank.auctionHouse.view.AuctionRightView.Object:Vật phẩm
+tank.auctionHouse.view.AuctionRightView.Total:(Tổng cộng
+tank.auctionHouse.view.AuctionSellLeftView.Choose:Vui lòng chọn vật phẩm muốn đem đấu giá.
+tank.auctionHouse.view.AuctionSellLeftView.8h:8 giờ
+tank.auctionHouse.view.AuctionSellLeftView.24h:24 giờ
+tank.auctionHouse.view.AuctionSellLeftView.48h:48 giờ
+tank.auctionHouse.view.AuctionSellLeftView.ChooseTwo:Vui lòng chọn vật phẩm muốn đem đấu giá.
+tank.auctionHouse.view.AuctionSellLeftView.Price:Vui lòng nhập giá khởi điểm.
+tank.auctionHouse.view.AuctionSellLeftView.PriceTwo:Giá mua ngay không được thấp hơn hoặc bằng giá khởi điểm.
+tank.auctionHouse.view.AuctionSellLeftView.storage:Không đủ vàng để lưu trữ vật phẩm.
+tank.auctionHouse.view.AuctionSellView.cancel:Bạn có chắc muốn hủy phiên đấu giá không?
+tank.auctionHouse.view.AuctionSellView.Price:Vật phẩm này đã có người đặt giá.
+tank.auctionHouse.view.AuctionSellView.Choose:Vui lòng chọn vật phẩm cần đấu giá.
+tank.auctionHouse.view.BagFrame.Choose:Vui lòng chọn vật phẩm trong túi để đấu giá.
+tank.auctionHouse.view.BrowseLeftListView:Tất cả
+tank.auctionHouse.view.BrowseLeftMenuView.All:Tất cả
+tank.auctionHouse.view.BrowseLeftMenuView.Hairdressing:Làm đẹp
+tank.auctionHouse.view.BrowseLeftMenuView.Arm:Trang bị
+tank.auctionHouse.view.BrowseLeftMenuView.Head:Trang sức
+tank.auctionHouse.view.BrowseLeftMenuView.Prop:Vật phẩm
+tank.auctionHouse.view.BrowseLeftMenuView.Weapon:Vũ khí
+choosecharacter.ChooseCharacterView.name:Tên nhân vật chứa từ ngữ không phù hợp.
+choosecharacter.ChooseCharacterView.space:Tên nhân vật không được chứa khoảng trắng.
+choosecharacter.ChooseCharacterView.string:Tên nhân vật chứa ký tự không hợp lệ.
+choosecharacter.ChooseCharacterView.input:Nhập tên nhân vật
+tank.RenameFrame.Consortia.FailWord:Tên bang hội chứa từ ngữ không phù hợp.
+tank.RenameFrame.Consortia.space:Tên bang hội không được chỉ gồm dấu cách.
+tank.RenameFrame.Consortia.string:Tên bang hội chứa ký tự không hợp lệ.
+tank.RenameFrame.Consortia.input:Vui lòng nhập tên bang hội.
+choosecharacter.ChooseSexPanel:Vui lòng chọn giới tính.
 tank.game.actions.ChangePlayerAction:☎■■■■Sua vez■■■■☎","☏□□□□Sua Vez□□□□☏
-tank.game.actions.SelfPlayerWalkAction:Força física insuficiente
-tank.game.ArrowViewIII.fall:Espere a sua vez para poder usar
-tank.game.ArrowViewIII.skill:Você precisa esperar {0} rodadas para poder usar esta função
-tank.game.EnergyViewIII.proximal:Canceled
-tank.game.PropShortCutView.prop:Tem certeza de que quer deletar este item?
-tank.game.RightPropView.prop:O item só pode ser usado para si mesmo
-tank.game.ToolStripView.suicide1:Tem certeza que quer se matar?
-tank.game.WebSpeedView.frame:Quadros:
-tank.game.WebSpeedView.delay:Atraso:
-tank.game.WebSpeedView.explain1:Isto é a média de tempo de conexão aos servidores. Se você está tendo delay durante o jogo, talvez você esteja tendo problemas com a sua conexão.
-tank.game.WebSpeedView.explain2:Isto é a fluência do jogo. Se a velocidade dos quadros não está bom, você pode mudar nas <FONT COLOR='#0099FF'> Configurações da tela </FONT> para melhorar a imagem. 
+tank.game.actions.SelfPlayerWalkAction:Không đủ thể lực.
+tank.game.ArrowViewIII.fall:Hãy chờ đến lượt của bạn để sử dụng.
+tank.game.ArrowViewIII.skill:Bạn cần chờ {0} lượt nữa mới có thể sử dụng chức năng này.
+tank.game.EnergyViewIII.proximal:Đã hủy
+tank.game.PropShortCutView.prop:Bạn có chắc muốn xóa vật phẩm này không?
+tank.game.RightPropView.prop:Vật phẩm này chỉ có thể dùng cho bản thân.
+tank.game.ToolStripView.suicide1:Bạn có chắc muốn tự hủy không?
+tank.game.WebSpeedView.frame:Khung hình:
+tank.game.WebSpeedView.delay:Độ trễ:
+tank.game.WebSpeedView.explain1:Đây là thời gian kết nối trung bình đến máy chủ. Nếu trò chơi bị trễ, có thể kết nối mạng của bạn đang gặp vấn đề.
+tank.game.WebSpeedView.explain2:Đây là độ mượt của trò chơi. Nếu tốc độ khung hình thấp, bạn có thể thay đổi trong <FONT COLOR='#0099FF'>Cài đặt hiển thị</FONT> để cải thiện hình ảnh.
 tank.game.BuffName11:Na Cópia do formigueiro da Formiga Mágica, o valor do limite da quantidade de sangue sofre adição. 
-tank.game.BuffName12:reforçar ataque
-tank.game.BuffName13:Despertar do Combate
-tank.game.BuffName14:Golpe violento
-tank.game.BuffName15:Ultra Capacidade Física
-tank.game.BuffName16:Liberação de Ódio
-tank.game.BuffName17:Guerreiro completo
-tank.game.BuffName18:Luz da Vida
-tank.game.BuffName19:Escudo da Esperança
-tank.game.BuffName20:Aumento de eficácia de ataque
-tank.game.BuffName21:Fogo da Ira do Ancestral
-tank.game.BuffName22:Proteção de Gelo
-tank.game.BuffName23:Firme como Montanha
-tank.game.BuffName24:vontade do Mos
-tank.game.BuffName25:Fonte da Purificação
-tank.game.BuffName26:Benção da Cura
-tank.game.BuffName27:Defesa Celeste
+tank.game.BuffName12:Tăng cường tấn công
+tank.game.BuffName13:Thức tỉnh chiến đấu
+tank.game.BuffName14:Đòn đánh dữ dội
+tank.game.BuffName15:Thể lực siêu cấp
+tank.game.BuffName16:Giải phóng phẫn nộ
+tank.game.BuffName17:Chiến binh toàn diện
+tank.game.BuffName18:Ánh sáng sinh mệnh
+tank.game.BuffName19:Khiên hy vọng
+tank.game.BuffName20:Tăng hiệu quả tấn công
+tank.game.BuffName21:Lửa giận tổ tiên
+tank.game.BuffName22:Bảo vệ băng giá
+tank.game.BuffName23:Vững như núi
+tank.game.BuffName24:Ý chí của Mos
+tank.game.BuffName25:Suối nguồn thanh tẩy
+tank.game.BuffName26:Phước lành hồi phục
+tank.game.BuffName27:Phòng thủ thiên giới
 tank.game.BuffName400:HP furacão
 tank.game.BuffName401:Ataque furacão
 tank.game.BuffName402:HP supremo
