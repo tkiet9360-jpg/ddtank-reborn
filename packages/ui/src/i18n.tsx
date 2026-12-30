@@ -1,13 +1,13 @@
 import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from "react";
 
-export type Locale = "pt-BR" | "en";
+export type Locale = "pt-BR" | "en" | "vi";
 
 const STORAGE_KEY = "ddtank.locale";
 
 function readStoredLocale(fallback: Locale): Locale {
   try {
     const v = localStorage.getItem(STORAGE_KEY);
-    return v === "en" || v === "pt-BR" ? v : fallback;
+    return v === "en" || v === "pt-BR" || v === "vi" ? v : fallback;
   } catch {
     return fallback;
   }
@@ -19,7 +19,7 @@ type Vars = Record<string, string | number>;
  * Tiny i18n. `pt-BR` is the source dictionary (keys are typed from it); `en` is the fallback.
  * Lookup: current locale -> en -> pt-BR -> key. `{name}` placeholders are interpolated.
  */
-export function createI18n<K extends string>(dicts: { "pt-BR": Record<K, string>; en: Partial<Record<K, string>> }) {
+export function createI18n<K extends string>(dicts: { "pt-BR": Record<K, string>; en: Partial<Record<K, string>>; vi?: Partial<Record<K, string>> }) {
   interface Ctx {
     locale: Locale;
     setLocale: (l: Locale) => void;
@@ -34,12 +34,12 @@ export function createI18n<K extends string>(dicts: { "pt-BR": Record<K, string>
   };
 
   const I18nContext = createContext<Ctx>({
-    locale: "pt-BR",
+    locale: "vi",
     setLocale: () => {},
     t: (key, vars) => translate("pt-BR", key, vars),
   });
 
-  function I18nProvider({ children, defaultLocale = "pt-BR" }: { children: ReactNode; defaultLocale?: Locale }) {
+  function I18nProvider({ children, defaultLocale = "vi" }: { children: ReactNode; defaultLocale?: Locale }) {
     const [locale, setLocaleState] = useState<Locale>(() => readStoredLocale(defaultLocale));
     const setLocale = useCallback((l: Locale) => {
       setLocaleState(l);
@@ -64,8 +64,8 @@ export function createI18n<K extends string>(dicts: { "pt-BR": Record<K, string>
 /** Compact PT-BR / EN switch. */
 export function LocaleToggle({ locale, onChange }: { locale: Locale; onChange: (l: Locale) => void }) {
   return (
-    <div className="inline-flex rounded-lg border border-line p-0.5 text-xs font-semibold" role="group" aria-label="Idioma / Language">
-      {(["pt-BR", "en"] as const).map((l) => (
+    <div className="inline-flex rounded-lg border border-line p-0.5 text-xs font-semibold" role="group" aria-label="Ngôn ngữ / Language">
+      {(["vi", "pt-BR", "en"] as const).map((l) => (
         <button
           key={l}
           type="button"
@@ -76,7 +76,7 @@ export function LocaleToggle({ locale, onChange }: { locale: Locale; onChange: (
             (locale === l ? "bg-panel-2 text-ink" : "text-muted hover:text-ink")
           }
         >
-          {l === "pt-BR" ? "PT" : "EN"}
+          {l === "pt-BR" ? "PT" : l === "vi" ? "VI" : "EN"}
         </button>
       ))}
     </div>
