@@ -9,7 +9,7 @@
  *   - `X`: the pt-BR overlay text if one exists, else the raw `game.*` value (same fallback the client uses)
  *   - `X__original`: always the raw `game.*` value, read-only reference
  * A PATCH to `X` never touches the raw column — it upserts `app."Translations"` (table, column, rowId,
- * lang="pt-BR"). The raw column stays the untouched vendor/donor text.
+ * lang=LANG). The raw column stays the untouched vendor/donor text.
  */
 import { and, eq } from "drizzle-orm";
 import { app as appTables } from "@ddt/db";
@@ -17,7 +17,7 @@ import type { AppCtx } from "../context.js";
 import type { ResourceDef } from "../routes/admin-resources.js";
 
 type Row = Record<string, unknown>;
-const LANG = "pt-BR";
+const LANG = process.env.DEFAULT_LANG ?? "vi-VN";
 
 /** Adds the pt-BR overlay (+ `__original`) to every translatable column of `rows`, keyed by `pkCol`. No-op for
  *  resources without `translatable` or an empty row set. */
