@@ -34,12 +34,12 @@ export function createI18n<K extends string>(dicts: { "pt-BR": Record<K, string>
   };
 
   const I18nContext = createContext<Ctx>({
-    locale: "vi",
+    locale: "pt-BR",
     setLocale: () => {},
-    t: (key, vars) => translate("vi", key, vars),
+    t: (key, vars) => translate("pt-BR", key, vars),
   });
 
-  function I18nProvider({ children, defaultLocale = "vi" }: { children: ReactNode; defaultLocale?: Locale }) {
+  function I18nProvider({ children, defaultLocale = "pt-BR" }: { children: ReactNode; defaultLocale?: Locale }) {
     const [locale, setLocaleState] = useState<Locale>(() => readStoredLocale(defaultLocale));
     useEffect(() => { document.documentElement.lang = locale; }, [locale]);
     const setLocale = useCallback((l: Locale) => {
