@@ -497,11 +497,30 @@ const en: Partial<Record<Key, string>> = {
   "common.saving": "Saving…",
 };
 
-export const { I18nProvider, useI18n } = createI18n<Key>({ "pt-BR": ptBR, en });
+const vi: Partial<Record<Key, string>> = {
+  "app.name": "Quản trị DDTank Reborn", "nav.group.overview": "Tổng quan", "nav.group.server": "Máy chủ", "nav.group.players": "Người chơi", "nav.group.content": "Nội dung game", "nav.group.site": "Website", "nav.group.system": "Hệ thống", "nav.dashboard": "Bảng điều khiển", "nav.config": "Cấu hình máy chủ", "nav.assets": "Tệp và hình ảnh", "nav.mail": "Gửi thư hàng loạt", "nav.events": "Sự kiện", "nav.donations": "Ủng hộ", "nav.logout": "Đăng xuất",
+  "palette.trigger": "Tìm kiếm…", "palette.title": "Tìm nhanh", "palette.lead": "Người chơi, vật phẩm, bang hội và trang — tất cả tại một nơi.", "palette.placeholder": "Tìm người chơi, vật phẩm, bang hội hoặc trang…", "palette.empty": "Không tìm thấy kết quả.", "palette.recent": "Gần đây", "palette.records": "Kết quả", "palette.pages": "Trang",
+  "login.title": "Bảng quản trị", "login.lead": "Chỉ tài khoản có quyền quản trị mới được truy cập.", "login.username": "Tên đăng nhập", "login.password": "Mật khẩu", "login.submit": "Đăng nhập", "login.invalid": "Tên đăng nhập hoặc mật khẩu không đúng.", "login.denied": "Tài khoản này không có quyền quản trị.", "login.required": "Vui lòng điền trường này",
+  "crud.search": "Tìm kiếm…", "crud.new": "Tạo mới", "crud.edit": "Chỉnh sửa", "crud.delete": "Xóa", "crud.save": "Lưu", "crud.create": "Tạo", "crud.cancel": "Hủy", "crud.confirm": "Xác nhận", "crud.actions": "Thao tác", "crud.empty": "Không tìm thấy dữ liệu", "crud.emptyHint": "Thay đổi từ khóa hoặc tạo bản ghi mới.", "crud.prev": "Trước", "crud.next": "Tiếp", "crud.created": "Đã tạo bản ghi", "crud.saved": "Đã lưu thay đổi", "crud.deleted": "Đã xóa bản ghi", "crud.deleteTitle": "Xóa {name}?", "crud.deleteBody": "Thao tác này không thể hoàn tác.", "crud.editTitle": "Chỉnh sửa {name}", "crud.newTitle": "Tạo {name}", "crud.loadError": "Không thể tải dữ liệu.", "crud.retry": "Thử lại", "crud.done": "Hoàn tất", "crud.yes": "Có", "crud.no": "Không", "crud.viewTable": "Danh sách", "crud.viewGrid": "Lưới biểu tượng",
+  "field.required": "Trường bắt buộc", "field.min": "Tối thiểu {min}", "field.max": "Tối đa {max}", "field.maxLength": "Tối đa {max} ký tự", "field.int": "Vui lòng nhập số nguyên", "field.number": "Vui lòng nhập số", "field.invalid": "Giá trị không hợp lệ", "field.json": "JSON không hợp lệ", "field.option": "Chọn một tùy chọn", "field.upload": "Tải ảnh lên", "field.uploading": "Đang tải lên…", "field.uploadError": "Tải lên thất bại", "field.select": "Chọn…",
+  "dash.title": "Bảng điều khiển", "dash.lead": "Tình trạng máy chủ theo thời gian thực (cập nhật mỗi 5 giây).", "dash.online": "Người chơi trực tuyến", "dash.rooms": "Phòng đang mở", "dash.matches": "Trận đấu đang diễn ra", "dash.registered": "Tài khoản đăng ký hôm nay", "dash.cpu": "CPU", "dash.mem": "Bộ nhớ", "dash.uptime": "Thời gian hoạt động", "dash.capacity": "Sức chứa",
+  "config.title": "Cấu hình máy chủ", "config.lead": "Địa chỉ, cổng, tỷ lệ và bảo trì. Thay đổi mạng yêu cầu khởi động lại máy chủ game.", "config.saved": "Đã lưu cấu hình", "config.hotUpdate.title": "Áp dụng ngay / Cập nhật game trực tiếp", "config.hotUpdate.apply": "Áp dụng ngay",
+  "events.title": "Sự kiện", "events.lead": "Lịch sự kiện và phần thưởng. Bật hoặc tắt mà không cần xóa.", "events.visual": "Trực quan", "events.calendar": "Lịch", "events.table": "Bảng", "events.today": "Hôm nay", "events.none": "Chọn sự kiện trong danh sách bên trái.", "events.editPanel": "Chỉnh sửa trường", "events.rewards": "Phần thưởng", "events.rewardsEmpty": "Chưa có phần thưởng.",
+  "quests.title": "Nhiệm vụ", "quests.lead": "Trình chỉnh sửa trực quan: xem nhiệm vụ như trong game và chỉnh sửa ở bảng bên cạnh.", "quests.visual": "Trực quan", "quests.table": "Bảng", "quests.conditions": "Điều kiện", "quests.rewards": "Phần thưởng", "quests.pickerPlaceholder": "Tìm nhiệm vụ…", "quests.pickerEmpty": "Không tìm thấy nhiệm vụ.", "quests.none": "Chọn nhiệm vụ trong danh sách bên trái.",
+  "dungeons.title": "Phó bản", "dungeons.lead": "Trình chỉnh sửa trực quan phó bản, độ khó, chuỗi nhiệm vụ và phần thưởng.", "dungeons.visual": "Trực quan", "dungeons.table": "Bảng", "dungeons.missions": "Nhiệm vụ", "dungeons.npcs": "NPC", "dungeons.drops": "Vật phẩm rơi", "dungeons.pickerPlaceholder": "Tìm phó bản…", "dungeons.pickerEmpty": "Không tìm thấy phó bản.", "dungeons.none": "Chọn phó bản trong danh sách bên trái.",
+  "items.title": "Vật phẩm", "items.lead": "Trình chỉnh sửa trực quan vật phẩm: biểu tượng, thuộc tính và cửa hàng.", "items.visual": "Trực quan", "items.table": "Bảng", "items.shop": "Cửa hàng", "items.pickerPlaceholder": "Tìm vật phẩm…", "items.pickerEmpty": "Không tìm thấy vật phẩm.", "items.none": "Chọn vật phẩm trong danh sách bên trái.",
+  "npcs.title": "NPC", "npcs.lead": "Trình chỉnh sửa trực quan thông tin chiến đấu của NPC.", "npcs.visual": "Trực quan", "npcs.table": "Bảng", "npcs.drops": "Vật phẩm rơi", "npcs.pickerPlaceholder": "Tìm NPC…", "npcs.pickerEmpty": "Không tìm thấy NPC.", "npcs.none": "Chọn NPC trong danh sách bên trái.",
+  "assets.title": "Tệp và hình ảnh", "assets.lead": "Tải hình ảnh, giao diện và biểu tượng lên kho lưu trữ mà client sử dụng.", "assets.folder": "Thư mục", "assets.upload": "Tải tệp lên", "assets.uploaded": "Đã tải lên {n} tệp", "assets.copy": "Sao chép URL", "assets.copied": "Đã sao chép URL", "assets.empty": "Thư mục trống", "assets.emptyHint": "Tải tệp lên thư mục này.", "assets.deleteConfirm": "Xóa {name}?",
+  "mail.title": "Thư hàng loạt", "mail.lead": "Gửi thư hệ thống (có thể đính kèm vật phẩm) đến nhiều người chơi.", "mail.send": "Gửi thư", "mail.sent": "Đã gửi thư đến {n} người chơi", "mail.history": "Lịch sử gửi",
+  "donations.title": "Ủng hộ", "donations.lead": "Cấu hình trang Ủng hộ và đối soát giao dịch Pix.", "donations.settingsSaved": "Đã lưu cài đặt", "donations.list": "Các khoản ủng hộ", "donations.exportCsv": "Xuất CSV",
+  "common.error": "Đã xảy ra lỗi.", "common.saving": "Đang lưu…",
+};
+
+export const { I18nProvider, useI18n } = createI18n<Key>({ "pt-BR": ptBR, en, vi });
 export type TKey = Key;
 
 /** Free text used in resource definitions: plain PT-BR string, or per-locale object. */
-export type Text = string | { "pt-BR": string; en?: string };
+export type Text = string | { "pt-BR": string; en?: string; vi?: string };
 
 export function useText() {
   const { locale } = useI18n();
@@ -509,7 +528,7 @@ export function useText() {
     (x: Text | undefined): string => {
       if (x === undefined) return "";
       if (typeof x === "string") return x;
-      return (locale === "en" ? x.en : undefined) ?? x["pt-BR"];
+      return (locale === "en" ? x.en : locale === "vi" ? x.vi : undefined) ?? x["pt-BR"];
     },
     [locale],
   );
