@@ -19,7 +19,7 @@ import { item, spec, type Row } from "../lib/spec.js";
  * original `game` schema text (no overlay row ever matches, which is the designed fallback).
  */
 // Keep API XML templates in the same locale as the game server; vi-VN uses original Vietnamese DB text.
-const LANG = process.env.DEFAULT_LANG ?? "vi-VN";
+const LANG = process.env.DEFAULT_LANG ?? "pt-BR";
 const TRANSLATED_PK: Record<string, string> = {
   Game_Map: "ID",
   Pve_Info: "ID",
