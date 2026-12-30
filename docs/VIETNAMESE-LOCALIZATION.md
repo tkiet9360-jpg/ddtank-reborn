@@ -20,7 +20,7 @@ This branch starts the Vietnamese build without changing the original Gunny 4.1 
 
 ## Remaining work — do not call the game fully translated yet
 
-1. Translate all 3,519 client language entries into Vietnamese, preserving keys, placeholders, markup, and formatting tokens.
+1. Translate all 3,520 client language entries into Vietnamese, preserving keys, placeholders, markup, and formatting tokens.
 2. Complete all website/admin dictionary keys; the current Vietnamese dictionaries are partial and use PT-BR fallback.
 3. Apply and visually verify the existing Vietnamese static XML overlays under `research/i18n/static-xml-vn/`.
 4. Audit and translate text baked into SWF images and static SWF TextFields. Existing Vietnamese audit files under `research/i18n/` are research inputs, not proof that all assets are patched.
