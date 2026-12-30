@@ -98,7 +98,7 @@ export const ConfigSchema = z.object({
   CHAT_COOLDOWN_SEC: num(3), // original SceneChatHandler: 30 s (felt like "chat is broken")
 
   /** Vietnamese server messages; override with LANGUAGE_FILE to select another language file. */
-  LANGUAGE_FILE: z.string().default(resolve(APP_ROOT, "..", "data", "Language-vn.txt")),
+  LANGUAGE_FILE: z.string().default(resolve(APP_ROOT, "data", "Language-vn.txt")),
   /** Language overlay for game database text. vi-VN intentionally falls back to the original Vietnamese DB values. */
   DEFAULT_LANG: z.string().default("vi-VN"),
   /** Dev only: accept any socket LOGIN password (the ticket is not checked). Refused when NODE_ENV=production. */
