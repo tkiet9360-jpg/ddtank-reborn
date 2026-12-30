@@ -799,84 +799,84 @@ tank.consortia.club.ConsortiaClubView.cellOpen:Nível insuficiente
 tank.consortia.consortiabank.ConsortiaBankView.titleText:Depósito pessoal
 tank.BagAndInfo.BankBag.titleText:Expansão do cofre pessoal
 tank.consortia.consortiashop.ConsortiaShopItem.checkMoney:O nível do Shopping da Sociedade não é suficiente
-tank.consortia.consortiashop.ConsortiaShopItem.Money:Você não possui Cupons suficientes, deseja comprar agora?
-tank.consortia.consortiashop.ConsortiaShopView.titleText:Shopping da Sociedade
-tank.consortia.myconsortia.frame.AlienationConsortiaFrame.NickName:Você não pode transferir a Sociedade para si mesmo!
-tank.consortia.myconsortia.frame.AlienationConsortiaFrame.Grade:O membro que pretende transferir a necessidade deve ser no mínimo "nível 12"!
-tank.consortia.myconsortia.frame.ConsortiaAssetManagerFrame.titleText:Administração de facilidades da Sociedade
-tank.consortia.myconsortia.frame.ConsortiaAssetManagerFrame.okFunction:Alteração já confirmada!
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consortiaLevel:A Sociedade está no nível máximo
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consortiaShopLevel:O shopping da Sociedade está no nível máximo
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.pleaseUpgrade:Por favor, aumente o nível da Sociedade
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.smith:O depósito da Sociedade está no nível máximo
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.store:O Ferreiro da Sociedade está no nível máximo
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.CONSORTIASHOPGRADE.explainTxt:Após o aumento de nível, pode-se comprar melhores itens
-grade:Nível
-consortia.upgrade:Nível da Sociedade
-consortia.Money:Riqueza
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consortiaShopUpgrade:Aumentar o nível do Shopping da Sociedade
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.contentUpgrade:Após o aumento de lvl os espaços aumentam. Hoje {0} disponíveis
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.contentSmith:O nível do depósito da Sociedade é {0}. Possui {1} espaços.
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.appealTxt:O nível da Sociedade é {0}
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consortiaSmithUpgrade:Aumentar o nível do depósito da Sociedade
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.success:Ao ↑ o lvl, terá mais êxito no fortalecimento e composição. Hoje a adição é
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.storeSuccess: O nível do ferreiro da Sociedade é {0}，a adição da sociedade é {1}
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.storeUpgrade:Aumentar o nível do ferreiro da Sociedade
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.condition:<FONT SIZE='12' FACE='Arial' KERNING='2' COLOR='#ff0000'>(Sem requisitos)</FONT>
-tank.consortia.myconsortia.MyConsortiaMemberList.tipArr.name:Nome do Membro
-tank.consortia.myconsortia.MyConsortiaMemberList.tipArr.duty:Posição da Sociedade
-tank.consortia.myconsortia.MyConsortiaMemberList.tipArr.level:Nível dos Membros
-tank.consortia.myconsortia.MyConsortiaMemberList.tipArr.time:Tempo desconectado
-tank.consortia.myconsortia.MyConsortiaView.consortiaStore:Ferreiro da Sociedade
-tank.manager.ChurchRoomManager.loadingMap:Carregando o cenário do casamento
-tank.manager.ItemManager.falseLoading:Falha ao carregar dados dos itens
-tank.manager.ItemManager.cigaretteAsh:Fogos de Artifício
-tank.manager.ItemManager.gift: Presente
-tank.manager.ItemManager.Description:Fogos de Artifício!
-tank.manager.PlayerManager.isInvent.msg:Você entrou para a Sociedade {0}
-tank.manager.PlayerManager.consortiaShop:Você aumentou nível do Shopping com sucesso p/ nível {0} 
-tank.manager.PlayerManager.consortiaShop2:O nível do Shopping da sua sociedade aumentou com sucesso p/ nível {0}
-tank.manager.PlayerManager.consortiaStore:Você aumentou nível do Ferreiro com sucesso p/ nível {0}
-tank.manager.PlayerManager.consortiaStore2:O nível do ferreiro da sua sociedade aumentou com sucesso p/ nível {0}
-tank.manager.PlayerManager.consortiaSmith:Você aumentou nível do depósito com sucesso p/ nível {0}
-tank.manager.PlayerManager.consortiaSmith2:O nível do depósito da sua sociedade aumentou com sucesso p/ nível {0}
-tank.manager.PlayerManager.IsMarried:Você já é casado(a)
-tank.manager.PlayerManager.notAllow:Não é possível casar com pessoas do mesmo sexo
-tank.manager.PlayerManager.married:A pessoa já casou
-tank.manager.PlayerManager.youMarried: Você já é casado(a)
-tank.manager.PlayerManager.isApplicant:aceitou o seu pedido de casamento.
-tank.manager.PlayerManager.refuseMarry:recusou o seu pedido de casamento
-tank.manager.PlayerManager.youAndOtherMarried:está casado com {0}
-tank.manager.PlayerManager.divorce:Você já se divorciou
-tank.manager.SocketManager.copyRight:Versão 
-tank.manager.TaskManager.ChannelListSelectView:Você recebeu uma nova tarefa, verifique-a
-tank.view.bagII.baglocked.BagLockedGetFrame.titleText:Desbloquear
-tank.view.bagII.baglocked.BagLockedGetFrame.titleText2:Deletar Segunda senha
-tank.view.bagII.baglocked.BagLockedGetFrame.input:Por favor insira a segunda senha
-tank.view.bagII.baglocked.BagLockedHelpFrame.titleText:Explicação da Segunda senha
-tank.view.bagII.baglocked.BagLockedSetFrame.tip1:A senha pode ter no mínimo 6 caracteres e no máximo 14 caracteres.
-tank.view.bagII.baglocked.BagLockedSetFrame.tip2:Por favor, insira a senha.
-tank.view.bagII.baglocked.BagLockedSetFrame.tip3:As duas senhas inseridas não são a mesma. Favor  tentar de novo. 
-tank.view.bagII.baglocked.BagLockedSetFrame.titleText:Configuração da Segunda senha
-tank.view.bagII.baglocked.BagLockedUpdateFrame.oldPassWord:Por favor, insira a senha original.
-tank.view.bagII.baglocked.BagLockedUpdateFrame.newPassWord:Insira a nova senha.
-tank.view.bagII.baglocked.BagLockedUpdateFrame.wrong: As duas senhas inseridas não são a mesma. Favor  tentar de novo
-tank.view.bagII.baglocked.BagLockedUpdateFrame.titleText:Alterar a segunda senha
-tank.view.bagII.BagIIView.bagLockedBtn:Configuração da segunda senha
-tank.view.bagII.BagIIView.level:Nível não suficiente.
-delet:Deletar
-tank.view.bagII.GoodsTipPanel.free:Reduz ferimentos
-tank.view.bagII.GoodsTipPanel.life:Vida
-tank.view.bagII.GoodsTipPanel.advance:Aumentar
-tank.view.changeColor.ChangeColorLeftView.glass:óculos
-tank.view.changeColor.ChangeColorLeftView.suit:terno
-tank.view.changeColor.ChangeColorLeftView.Wings:Asas 
-tank.view.chat.FaceTextField.copy:Copiar
-tank.view.common.church.DialogueAgreePropose.okLabel:Realizar Cerimônia
-tank.view.common.church.DialogueAgreePropose.cancelLabel:Realizar depois
+tank.consortia.consortiashop.ConsortiaShopItem.Money:Bạn không đủ phiếu, bạn có muốn mua ngay không?
+tank.consortia.consortiashop.ConsortiaShopView.titleText:Cửa hàng Bang hội
+tank.consortia.myconsortia.frame.AlienationConsortiaFrame.NickName:Bạn không thể chuyển nhượng Bang hội cho chính mình!
+tank.consortia.myconsortia.frame.AlienationConsortiaFrame.Grade:Thành viên nhận chuyển nhượng phải đạt ít nhất cấp 12!
+tank.consortia.myconsortia.frame.ConsortiaAssetManagerFrame.titleText:Quản lý cơ sở vật chất Bang hội
+tank.consortia.myconsortia.frame.ConsortiaAssetManagerFrame.okFunction:Đã xác nhận thay đổi!
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consortiaLevel:Bang hội đã đạt cấp tối đa
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consortiaShopLevel:Cửa hàng Bang hội đã đạt cấp tối đa
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.pleaseUpgrade:Vui lòng nâng cấp Bang hội
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.smith:Kho Bang hội đã đạt cấp tối đa
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.store:Thợ rèn Bang hội đã đạt cấp tối đa
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.CONSORTIASHOPGRADE.explainTxt:Sau khi nâng cấp, bạn có thể mua vật phẩm tốt hơn
+grade:Cấp
+consortia.upgrade:Cấp Bang hội
+consortia.Money:Tài sản
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consortiaShopUpgrade:Nâng cấp Cửa hàng Bang hội
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.contentUpgrade:Sau khi nâng cấp, số ô sẽ tăng. Hiện có {0} ô trống
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.contentSmith:Kho Bang hội cấp {0}, có {1} ô chứa
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.appealTxt:Bang hội hiện ở cấp {0}
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.consortiaSmithUpgrade:Nâng cấp Kho Bang hội
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.success:Nâng cấp giúp tăng tỷ lệ cường hóa và hợp thành. Mức cộng hiện tại là
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.storeSuccess:Thợ rèn Bang hội cấp {0}, mức cộng của Bang hội là {1}
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.storeUpgrade:Nâng cấp Thợ rèn Bang hội
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.condition:<FONT SIZE='12' FACE='Arial' KERNING='2' COLOR='#ff0000'>(Không yêu cầu)</FONT>
+tank.consortia.myconsortia.MyConsortiaMemberList.tipArr.name:Tên thành viên
+tank.consortia.myconsortia.MyConsortiaMemberList.tipArr.duty:Chức vụ Bang hội
+tank.consortia.myconsortia.MyConsortiaMemberList.tipArr.level:Cấp thành viên
+tank.consortia.myconsortia.MyConsortiaMemberList.tipArr.time:Thời gian ngoại tuyến
+tank.consortia.myconsortia.MyConsortiaView.consortiaStore:Thợ rèn Bang hội
+tank.manager.ChurchRoomManager.loadingMap:Đang tải bản đồ lễ cưới
+tank.manager.ItemManager.falseLoading:Không thể tải dữ liệu vật phẩm
+tank.manager.ItemManager.cigaretteAsh:Pháo hoa
+tank.manager.ItemManager.gift:Quà tặng
+tank.manager.ItemManager.Description:Pháo hoa!
+tank.manager.PlayerManager.isInvent.msg:Bạn đã gia nhập Bang hội {0}
+tank.manager.PlayerManager.consortiaShop:Bạn đã nâng cấp Cửa hàng lên cấp {0}
+tank.manager.PlayerManager.consortiaShop2:Cửa hàng Bang hội đã được nâng lên cấp {0}
+tank.manager.PlayerManager.consortiaStore:Bạn đã nâng cấp Thợ rèn lên cấp {0}
+tank.manager.PlayerManager.consortiaStore2:Thợ rèn Bang hội đã được nâng lên cấp {0}
+tank.manager.PlayerManager.consortiaSmith:Bạn đã nâng cấp Kho lên cấp {0}
+tank.manager.PlayerManager.consortiaSmith2:Kho Bang hội đã được nâng lên cấp {0}
+tank.manager.PlayerManager.IsMarried:Bạn đã kết hôn
+tank.manager.PlayerManager.notAllow:Không thể kết hôn với người cùng giới tính
+tank.manager.PlayerManager.married:Người này đã kết hôn
+tank.manager.PlayerManager.youMarried:Bạn đã kết hôn
+tank.manager.PlayerManager.isApplicant:đã chấp nhận lời cầu hôn của bạn.
+tank.manager.PlayerManager.refuseMarry:đã từ chối lời cầu hôn của bạn
+tank.manager.PlayerManager.youAndOtherMarried:đã kết hôn với {0}
+tank.manager.PlayerManager.divorce:Bạn đã ly hôn
+tank.manager.SocketManager.copyRight:Phiên bản 
+tank.manager.TaskManager.ChannelListSelectView:Bạn có nhiệm vụ mới, hãy kiểm tra!
+tank.view.bagII.baglocked.BagLockedGetFrame.titleText:Mở khóa
+tank.view.bagII.baglocked.BagLockedGetFrame.titleText2:Xóa mật khẩu cấp hai
+tank.view.bagII.baglocked.BagLockedGetFrame.input:Vui lòng nhập mật khẩu cấp hai
+tank.view.bagII.baglocked.BagLockedHelpFrame.titleText:Hướng dẫn mật khẩu cấp hai
+tank.view.bagII.baglocked.BagLockedSetFrame.tip1:Mật khẩu phải dài từ 6 đến 14 ký tự.
+tank.view.bagII.baglocked.BagLockedSetFrame.tip2:Vui lòng nhập mật khẩu.
+tank.view.bagII.baglocked.BagLockedSetFrame.tip3:Hai mật khẩu không trùng khớp. Vui lòng thử lại.
+tank.view.bagII.baglocked.BagLockedSetFrame.titleText:Thiết lập mật khẩu cấp hai
+tank.view.bagII.baglocked.BagLockedUpdateFrame.oldPassWord:Vui lòng nhập mật khẩu cũ.
+tank.view.bagII.baglocked.BagLockedUpdateFrame.newPassWord:Vui lòng nhập mật khẩu mới.
+tank.view.bagII.baglocked.BagLockedUpdateFrame.wrong:Hai mật khẩu không trùng khớp. Vui lòng thử lại.
+tank.view.bagII.baglocked.BagLockedUpdateFrame.titleText:Đổi mật khẩu cấp hai
+tank.view.bagII.BagIIView.bagLockedBtn:Thiết lập mật khẩu cấp hai
+tank.view.bagII.BagIIView.level:Cấp độ không đủ.
+delet:Xóa
+tank.view.bagII.GoodsTipPanel.free:Giảm sát thương
+tank.view.bagII.GoodsTipPanel.life:Sinh lực
+tank.view.bagII.GoodsTipPanel.advance:Tăng cấp
+tank.view.changeColor.ChangeColorLeftView.glass:Kính
+tank.view.changeColor.ChangeColorLeftView.suit:Trang phục
+tank.view.changeColor.ChangeColorLeftView.Wings:Cánh
+tank.view.chat.FaceTextField.copy:Sao chép
+tank.view.common.church.DialogueAgreePropose.okLabel:Tiến hành hôn lễ
+tank.view.common.church.DialogueAgreePropose.cancelLabel:Để sau
 songti:Times New Roman
-accept:Aceitar
-refuse:Recusar
+accept:Chấp nhận
+refuse:Từ chối
 tank.view.common.church.ProposeResponseFrame.titleText:Pedido de casamento
 tank.view.common.church.ProposeResponseFrame.msg:Você recusou o pedido de casamento de {0}!
 tank.view.common.AddPricePanel.label:Este item expirou, por favor faça a renovação
