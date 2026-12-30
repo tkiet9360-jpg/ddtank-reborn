@@ -429,175 +429,176 @@ tank.view.im.IMConsortiaList.paiming:Xếp hạng bang hội của bạn:
 tank.view.im.IMController.yitianjia:Đã kết bạn thành công với {0}. Bạn có muốn bắt đầu trò chuyện riêng không?
 tank.view.im.IMController.hi:[{0}] đã thêm bạn làm bạn bè. Bạn có muốn kết bạn lại không?
 tank.auctionHouse.controller.AuctionHouseController:Estes itens não existem
-tank.view.im.IMController.chongfu:Você não pode adicionar o mesmo amigo mais de uma vez.
-tank.view.im.IMController.friend:Já te adicionou como amigo(a).
-tank.view.task.TaskCanAcceptView.nextInfo:Próximo
-tank.view.task.TaskCanAcceptView.finishTask:Aceitar Tarefa
-tank.view.task.TaskCatalogContentView.dropTask:Desistir da Tarefa
-tank.view.task.TaskCatalogContentView.finishTask:Completar Tarefa
-tank.view.task.TaskCatalogContentView.over:(Completada)
-tank.view.task.TaskCatalogContentView.tip:Lembrete
-tank.view.task.TaskCatalogContentView.dropTaskII:Tem certeza de que quer desistir da tarefa?
-tank.view.task.TaskCatalogContentView.dropTaskIII:A tarefa ainda não terminou
-tank.view.task.TaskCatalogContentView.chooseYourAward:Escolha uma recompensa e depois clique em coletar
-tank.view.tutorial.EnterTutorialFrame.lodingTip:Carregando...
-tank.view.emailII.BagFrame.selectBag:Por favor escolha um item na mochila para ser anexado
-tank.view.emailII.EmailIIDiamondView.emailTip:LembreteE-mail de pagamento
-tank.view.emailII.EmailIIDiamondView.deleteTip:Serão descontados
-tank.view.emailII.EmailIIDiamondView.money:Cupons
-tank.view.emailII.EmailIIDiamondView.moneyDeficient:Você não possui Cupons suficientes
-tank.view.emailII.EmailIIStripView.sender:De:
-tank.view.emailII.EmailIIStripView.validity:Tempo restante:
-tank.view.emailII.EmailIIStripView.day:Dia(s)
-tank.view.emailII.EmaillIIBagCell.isBinds:Item limitado
-tank.view.emailII.EmaillIIBagCell.RemainDate:Este item expirou
-tank.view.emailII.WritingView.sender:Por favor, preencha o destinatário
-tank.view.emailII.WritingView.annex.tip:Adicionar anexo
-tank.view.emailII.WritingView.NickName:Você não pode mandar e-mail para si mesmo
-tank.view.emailII.WritingView.topic:Por favor, insira o assunto do e-mail
-tank.view.emailII.WritingView.contentLength:A sua mensagem não pode ter mais de 300 caracteres!
-tank.view.emailII.WritingView.annex:Emails de pagamento precisam conter anexos.
-tank.view.emailII.WritingView.money_txt:Nos emails de pagamento precisa-se constar o valor a ser pago
-tank.view.emailII.LoadSendInfoError:Falha no envio do e-mail!
-tank.view.emailII.LoadMailAllInfoError:Falha ao carregar as informações do E-mail!
-tank.view.emailII.WritingView.tip:Lembrete
-tank.view.emailII.WritingView.isEdit:Seu email não foi enviado.Tem certeza de que quer cancelar?
-tank.view.im.IMFriendList.online:Disponível
-tank.view.im.IMFriendList.offline:Ausente
-tank.view.im.IMFriendList.addFriend:adicionar amigo
-tank.view.im.IMFriendList.InviteFriend:Convidar amigo da comunidade
-tank.view.im.IMFriendItem.delete:Deletar
-tank.view.im.IMFriendItem.deleteFriend:Tem certeza de que quer deletar esse amigo?
-shop.ShopIITryDressView.repeal:Restaurar imagem
-shop.ShopIITryDressView.returnToBegin1:Tirar toda a vestimenta
-shop.ShopIITryDressView.returnToBegin2:Voltar a imagem inicial
-road.ui.controls.TabPanel.zhi: O valor do índice deve ser de 0 a {0}
+tank.view.im.IMController.chongfu:Bạn không thể thêm cùng một người bạn nhiều lần.
+tank.view.im.IMController.friend:Người này đã thêm bạn làm bạn bè.
+tank.view.task.TaskCanAcceptView.nextInfo:Tiếp theo
+tank.view.task.TaskCanAcceptView.finishTask:Nhận nhiệm vụ
+tank.view.task.TaskCatalogContentView.dropTask:Từ bỏ nhiệm vụ
+tank.view.task.TaskCatalogContentView.finishTask:Hoàn thành nhiệm vụ
+tank.view.task.TaskCatalogContentView.over:(Đã hoàn thành)
+tank.view.task.TaskCatalogContentView.tip:Nhắc nhở
+tank.view.task.TaskCatalogContentView.dropTaskII:Bạn có chắc muốn từ bỏ nhiệm vụ này không?
+tank.view.task.TaskCatalogContentView.dropTaskIII:Nhiệm vụ chưa hoàn thành.
+tank.view.task.TaskCatalogContentView.chooseYourAward:Chọn phần thưởng rồi nhấn Nhận.
+tank.view.tutorial.EnterTutorialFrame.lodingTip:Đang tải...
+tank.view.emailII.BagFrame.selectBag:Vui lòng chọn vật phẩm trong túi để đính kèm.
+tank.view.emailII.EmailIIDiamondView.emailTip:Nhắc nhở: Email thanh toán
+tank.view.emailII.EmailIIDiamondView.deleteTip:Sẽ bị khấu trừ
+tank.view.emailII.EmailIIDiamondView.money:Phiếu
+tank.view.emailII.EmailIIDiamondView.moneyDeficient:Bạn không đủ phiếu.
+tank.view.emailII.EmailIIStripView.sender:Người gửi:
+tank.view.emailII.EmailIIStripView.validity:Thời gian còn lại:
+tank.view.emailII.EmailIIStripView.day:Ngày
+tank.view.emailII.EmaillIIBagCell.isBinds:Vật phẩm đã khóa
+tank.view.emailII.EmaillIIBagCell.RemainDate:Vật phẩm này đã hết hạn.
+tank.view.emailII.WritingView.sender:Vui lòng nhập người nhận.
+tank.view.emailII.WritingView.annex.tip:Thêm tệp đính kèm
+tank.view.emailII.WritingView.NickName:Bạn không thể gửi thư cho chính mình.
+tank.view.emailII.WritingView.topic:Vui lòng nhập tiêu đề thư.
+tank.view.emailII.WritingView.contentLength:Nội dung thư không được vượt quá 300 ký tự!
+tank.view.emailII.WritingView.annex:Thư thanh toán phải có tệp đính kèm.
+tank.view.emailII.WritingView.money_txt:Thư thanh toán phải ghi rõ số tiền cần thanh toán.
+tank.view.emailII.LoadSendInfoError:Gửi thư thất bại!
+tank.view.emailII.LoadMailAllInfoError:Tải thông tin thư thất bại!
+tank.view.emailII.WritingView.tip:Nhắc nhở
+tank.view.emailII.WritingView.isEdit:Thư của bạn chưa được gửi. Bạn có chắc muốn hủy không?
+tank.view.im.IMFriendList.online:Trực tuyến
+tank.view.im.IMFriendList.offline:Ngoại tuyến
+tank.view.im.IMFriendList.addFriend:Thêm bạn bè
+tank.view.im.IMFriendList.InviteFriend:Mời bạn bè trong cộng đồng
+tank.view.im.IMFriendItem.delete:Xóa
+tank.view.im.IMFriendItem.deleteFriend:Bạn có chắc muốn xóa người bạn này không?
+shop.ShopIITryDressView.repeal:Khôi phục ngoại hình
+shop.ShopIITryDressView.returnToBegin1:Tháo toàn bộ trang phục
+shop.ShopIITryDressView.returnToBegin2:Khôi phục ngoại hình ban đầu
+road.ui.controls.TabPanel.zhi:Giá trị chỉ số phải nằm trong khoảng từ 0 đến {0}
 road.ui.controls.TabPanel.zhijian:.
-tank.game.ToolStripView.limit:A sua vida está menor que 30%, não dá para se suicidar!
-tank.room.RoomIIPlayerItem.chat:Conversa Privada
-tank.room.RoomIIPlayerItem.look:Verificar
-tank.room.RoomIIPlayerItem.friend:adicionar como amigo
-tank.room.RoomIIPlayerItem.copy:Copiar nome
-tank.view.scenechatII.SceneChatIIView.selfChat:você não pode conversar consigo mesmo.
-tank.view.bagII.DeleteGoodsBtn.break:Separar
-tank.room.RoomIIPlayerItem.addFriend:+Amigos
-tank.room.RoomIIPlayerItem.view:Verificar
-tank.room.RoomIIPlayerItem.exitRoom:Expulsar da sala
-tank.view.bagII.BreakGoodsView.wrong2:Por favor, insira a quantidade
-shop.ShopIITryDressView.hideHat:chapéu
-tank.task.TaskPannelPosView.loginPath:DDtank_Login Oficial
-shop.ShopIISaveFigurePanel.stipple:Falta {0} (Cupons)
-shop.ShopIISaveFigurePanel.medal:Falta {0} (Medalhas)
-shop.ShopIIBtnPanel.present:Tem certeza que quer dar como presente?
-tank.menu.PrivateChat:Enviar Informação
-tank.menu.ViewInfo:Verificar Informação
-tank.menu.AddFriend:adicionar amigo
-tank.menu.CopyName:Copiar Nome
-tank.menu.AddBlack:Adicionar à Lista Negra
-tank.menu.Up:Promover
-tank.menu.Down:Rebaixar
-tank.menu.Invite:Convidar
-tank.menu.ChatAllow:Proibir de falar
-tank.menu.ChatDisable:Permitir falar
-tank.menu.ClubName:Sociedade:
-tank.menu.GongXun:Prêmio:{0}
-tank.menu.Level:Nível:{0}
-tank.menu.WinCount:Total de vitórias:{0}
-tank.menu.LostCount:Total de derrotas:{0}
-tank.menu.Winrate:Taxa de vitórias:{0}
-tank.room.UpdateGameStyle:Canceled
-tank.data.RoomInfo.BeginFree:Processo de busca sucedido! A sua equipe começará o combate!
-tank.data.RoomInfo.BeginClub:Processo de busca sucedido! A sua equipe começará a guerra de sociedades!
-tank.manager.PlayerManger.friendOnline:Entrou 
-tank.manager.PlayerManger.friendOffline:Saiu
-tank.data.player.FightingPlayerInfo.your:Você conquistou <{0}>
-tank.game.GameView.player:O jogador [{0}] já saiu
-tank.view.chat.ChatInput.time:Você digitou muito rápido
-tank.room.PickupPanel.ChangeStyle:No momento não há Sociedades disponíveis!<br> Deseja entrar para a lista do combate competitivo?
-tank.consortia.club.consortiaList:Lista de Sociedades
-tank.consortia.club.searchTxt:Insira o nome da Sociedade
-tank.consortia.club.text:Esse cara é muito preguiçoso, não escreveu nada!
+tank.game.ToolStripView.limit:HP của bạn dưới 30%, không thể tự hủy!
+tank.room.RoomIIPlayerItem.chat:Trò chuyện riêng
+tank.room.RoomIIPlayerItem.look:Xem thông tin
+tank.room.RoomIIPlayerItem.friend:Thêm bạn bè
+tank.room.RoomIIPlayerItem.copy:Sao chép tên
+tank.view.scenechatII.SceneChatIIView.selfChat:Bạn không thể trò chuyện với chính mình.
+tank.view.bagII.DeleteGoodsBtn.break:Tách
+tank.room.RoomIIPlayerItem.addFriend:+Bạn bè
+tank.room.RoomIIPlayerItem.view:Xem thông tin
+tank.room.RoomIIPlayerItem.exitRoom:Mời khỏi phòng
+tank.view.bagII.BreakGoodsView.wrong2:Vui lòng nhập số lượng.
+shop.ShopIITryDressView.hideHat:Mũ
+tank.task.TaskPannelPosView.loginPath:DDTank — Đăng nhập chính thức
+shop.ShopIISaveFigurePanel.stipple:Thiếu {0} (Phiếu)
+shop.ShopIISaveFigurePanel.medal:Thiếu {0} (Huy chương)
+shop.ShopIIBtnPanel.present:Bạn có chắc muốn tặng vật phẩm này không?
+tank.menu.PrivateChat:Gửi tin nhắn
+tank.menu.ViewInfo:Xem thông tin
+tank.menu.AddFriend:Thêm bạn bè
+tank.menu.CopyName:Sao chép tên
+tank.menu.AddBlack:Thêm vào danh sách đen
+tank.menu.Up:Thăng chức
+tank.menu.Down:Giáng chức
+tank.menu.Invite:Mời
+tank.menu.ChatAllow:Cấm chat
+tank.menu.ChatDisable:Cho phép chat
+tank.menu.ClubName:Bang hội:
+tank.menu.GongXun:Cống hiến: {0}
+tank.menu.Level:Cấp: {0}
+tank.menu.WinCount:Tổng số trận thắng: {0}
+tank.menu.LostCount:Tổng số trận thua: {0}
+tank.menu.Winrate:Tỷ lệ thắng: {0}
+tank.room.UpdateGameStyle:Đã hủy
+tank.data.RoomInfo.BeginFree:Ghép đội thành công! Đội của bạn sẽ bắt đầu chiến đấu!
+tank.data.RoomInfo.BeginClub:Ghép đội thành công! Đội của bạn sẽ bắt đầu bang chiến!
+tank.manager.PlayerManger.friendOnline:Đã vào
+tank.manager.PlayerManger.friendOffline:Đã thoát
+tank.data.player.FightingPlayerInfo.your:Bạn đã giành được <{0}>
+tank.game.GameView.player:Người chơi [{0}] đã rời trận đấu.
+tank.view.chat.ChatInput.time:Bạn gửi tin nhắn quá nhanh.
+tank.room.PickupPanel.ChangeStyle:Hiện không có bang hội nào khả dụng!<br>Bạn có muốn tham gia hàng chờ đấu xếp hạng không?
+tank.consortia.club.consortiaList:Danh sách bang hội
+tank.consortia.club.searchTxt:Nhập tên bang hội
+tank.consortia.club.text:Người chơi này chưa viết giới thiệu.
 tank.consortia.club.CreatConsortiaFrame.titleText:Tạo bang hội
-tank.consortia.club.CreatConsortiaFrame.inputPlease:Insira o nome da Sociedade que você quer criar
-tank.consortia.club.CreatConsortiaFrame.yourGrade:O seu nível é menor de 12
-tank.consortia.consortiadiplomatism.ConsortiaDiplomatismView.searchTxt:Insira o nome da Sociedade
-tank.consortia.consortiadiplomatism.ConsortiaDiplomatismView.inputPlease:Escolha os filtros para a sua procura
-tank.consortia.consortiadiplomatism.ConsortiaDiplomatismView.text:Esse cara é muito preguiçoso!
-tank.consortia.myconsortia.frame.AlienationConsortiaFrame.titleText:Transferir Sociedade
-tank.consortia.myconsortia.frame.LoadMyconsortiaInfoError:Falha ao carregar  informações da Sociedade!
-tank.consortia.myconsortia.frame.LoadMemberInfoError:Falha ao carregar a lista de membros da Sociedade!
-tank.consortia.myconsortia.frame.LoadMyconsortiaLevelError:Falha ao carregar a informação do nível da Sociedade!
-tank.consortia.myconsortia.frame.LoadMyconsortiaListError:Falha ao carregar a lista de informações da Sociedade!
-tank.consortia.myconsortia.frame.LoadApplyRecordError:Falha ao carregar o registro de aplicações para Sociedade!
-tank.consortia.myconsortia.frame.LoadDutyListError:Falha ao carregar a lista de posições da Sociedade!
-tank.consortia.myconsortia.frame.LoadEnemyInfoError:Falha ao carregar informações das relações de hostilidades da Sociedade!
-tank.consortia.myconsortia.frame.AlienationConsortiaFrame.inputName:Por favor, insira o apelido do jogador:
-tank.consortia.myconsortia.frame.AlienationConsortiaFrame.info:Lembrete:A Sociedade só pode ser transferida para um dos membros da mesma 
-tank.consortia.myconsortia.frame.DeleteMemberFrame.titleText:Excluir Membro
-tank.consortia.myconsortia.frame.DeleteMemberFrame.inputName:Por favor, insira o apelido do jogador:
-tank.consortia.myconsortia.frame.DeleteMemberFrame.delete:Você não pode excluir membros da mesma ou de maior posição 
-tank.consortia.myconsortia.frame.DeleteMemberFrame.success:Operação sucedida
-tank.consortia.myconsortia.frame.DisbandConsortiaFrame.titleText:Dissolver Sociedade
-tank.consortia.myconsortia.frame.DisbandConsortiaFrame.sure:Por favor, insira no quadrado “Disband”para confirmar
-tank.consortia.myconsortia.frame.ExitConsortiaFrame.titleText:Sair da Sociedade
-tank.consortia.myconsortia.frame.ExitConsortiaFrame.quit:Por favor, insira no quadrado“Quit”para confimar.
-tank.consortia.myconsortia.frame.MyConsortiaAfficheFrame.titleText:Declaração da Sociedade
-tank.consortia.myconsortia.frame.MyConsortiaAfficheFrame.long:O texto digitado é muito longo!
-tank.consortia.myconsortia.frame.MyConsortiaAfficheFrame.input:Insira o conteúdo da Declaração da Sociedade!
-tank.consortia.myconsortia.frame.MyConsortiaDeclarationFrame.titleText:Declaração da Sociedade
-tank.consortia.myconsortia.frame.MyConsortiaDeclarationFrame.long:O texto digitado é muito longo!
-tank.consortia.myconsortia.frame.MyConsortiaDeclarationFrame.input:Por favor insira a Declaração da Sociedade
-tank.consortia.myconsortia.frame.MyConsortiaJobItem.null:O nome não pode conter espaços!
-tank.consortia.myconsortia.frame.MyConsortiaJobItem.diffrent:Posições diferentes devem ter nomes diferentes
-tank.consortia.myconsortia.frame.MyConsortiaJobItem.duty:O nome da posição possui caracteres inválidos!
-tank.consortia.myconsortia.frame.MyConsortiaRightsFrame.titleText:Posição de Administração
-tank.consortia.myconsortia.frame.MyConsortiaTax.titleText:Doação à Sociedade
-tank.consortia.myconsortia.frame.MyConsortiaTax.money:Atualmente você tem {0} Cupons, insira a quantidade desejada a doar
-tank.consortia.myconsortia.frame.MyConsortiaTax.input:A quantidade de Cupons deve ser maior ou igual à 2
-tank.consortia.myconsortia.frame.MyConsortiaTax.info:Lembrete
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.titleText:Nível da Sociedade
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.okLabel:Aumentar de Nível
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.sure:Tem certeza que quer aumentar o nível da Sociedade?
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.gold:Moedas de Ouro Insuficientes!
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.explainTxt:A sua Sociedade está no nível máximo. Atualmente o limite máximo de membros permitido é {0} membros.
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.null:Nenhum
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.upgrade:Com o ↑ do lvl da Soc. ↑ o limite máx. de membros permitido. Hoje o limite é {0}.
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.nextLevel:O nível da Sociedade é {0} e o limite máximo de membros permitido é {1} 
-tank.consortia.myconsortia.frame.RecruitMemberFrame.titleText:Recrutar Membro
-tank.consortia.myconsortia.frame.RecruitMemberFrame.tipTxt:Por favor, insira o apelido do jogador:
-tank.consortia.myconsortia.MyConsortiaAuditingApplyList.titleText:Análise e aprovação
-tank.consortia.myconsortia.MyConsortiaAuditingApplyList.okLabel:Recrutar Membro
-tank.consortia.myconsortia.MyConsortiaInfoPane.week:será descontado da riqueza da\nSociedade a cada semana.
-tank.consortia.myconsortia.MyConsortiaInfoPane.time:O próximo desconto será:
-tank.consortia.myconsortia.MyConsortiaView.titleText:Explicação da Sociedade
-tank.consortia.myconsortia.MyConsortiaMemberInfoItem.offlineTxt:Disponível
-tank.consortia.myconsortia.AtLeastChoose:Por favor, selecione pelo menos uma categoria
-tank.manager.ChatManagerII.cannot:Não é possível começar uma conversa privada consigo mesmo!
-tank.manager.ChatManagerII.you:Você não pertence a nenhuma Sociedade!
-tank.manager.ChatManagerII.now:Você não está em um time
-tank.manager.HYellowGlowButtonManager.Error:O nome {0} está repetido
-tank.manager.PlayerManager.msg:A Sociedade a qual você pertencia foi dissolvida
-tank.manager.PlayerManager.invite:O convite foi aceito!
-tank.manager.PlayerManager.success:Você entrou para a Sociedade <{0}>
-tank.manager.PlayerManager.disband: A Sociedade a qual você pertencia foi dissolvida
-tank.manager.PlayerManager.delect:<{0}> expulsou você da Sociedade 
-tank.manager.PlayerManager.leave:Você saiu da Sociedade
-tank.manager.PlayerManager.upgrade:Parabéns a sua Sociedade aumentou de nível com sucesso. Agora a Sociedade está no nível {0} e o limite máximo de membros é de {1} membros.
-tank.manager.PlayerManager.up:aumentou para o nível
-tank.manager.PlayerManager.upsuccess:Promoção de membros sucedida!
-tank.manager.PlayerManager.upfalse:Falha na promoção de membros!
-tank.manager.PlayerManager.downsuccess:Rebaixamento de membros sucedido!
-tank.manager.PlayerManager.downfalse:Falha no rebaixamento de membros!
-tank.manager.PlayerManager.consortia:{0} expulsou {1} da Sociedade
-tank.manager.PlayerManager.leaveconsortia:<{0}>saiu da Sociedade
-tank.menu.RightMenuPanel.btnChat.label:Canceled
-tank.view.bagII.KeySetFrame.titleText:Configuração do atalho do teclado
-tank.view.bagII.KeySetFrame.autocheck:Complementação automática
-tank.view.bagII.KeySetFrame.autocheck.tips:Se você decidir ativar essa função o sistema automaticamente irá escolher os atalhos cujos espaçoes não foram preenchidos
-tank.view.ChannelList.FastMenu.titleText:Pular(T)
-tank.view.chat.ChannelListSelectView.big:Grande alto-falante
-tank.view.chat.ChannelListSelectView.small:Pequena alto-falante
-tank.view.chat.ChannelListSelectView.private:Conversa Privada
+tank.consortia.club.CreatConsortiaFrame.inputPlease:Nhập tên bang hội bạn muốn tạo.
+tank.consortia.club.CreatConsortiaFrame.yourGrade:Cấp độ của bạn chưa đạt cấp 12.
+tank.consortia.consortiadiplomatism.ConsortiaDiplomatismView.searchTxt:Nhập tên bang hội
+tank.consortia.consortiadiplomatism.ConsortiaDiplomatismView.inputPlease:Chọn điều kiện tìm kiếm.
+tank.consortia.consortiadiplomatism.ConsortiaDiplomatismView.text:Người chơi này chưa viết giới thiệu!
+tank.consortia.myconsortia.frame.AlienationConsortiaFrame.titleText:Chuyển nhượng bang hội
+tank.consortia.myconsortia.frame.LoadMyconsortiaInfoError:Tải thông tin bang hội thất bại!
+tank.consortia.myconsortia.frame.LoadMemberInfoError:Tải danh sách thành viên bang hội thất bại!
+tank.consortia.myconsortia.frame.LoadMyconsortiaLevelError:Tải thông tin cấp bang hội thất bại!
+tank.consortia.myconsortia.frame.LoadMyconsortiaListError:Tải danh sách thông tin bang hội thất bại!
+tank.consortia.myconsortia.frame.LoadApplyRecordError:Tải lịch sử xin gia nhập bang hội thất bại!
+tank.consortia.myconsortia.frame.LoadDutyListError:Tải danh sách chức vụ bang hội thất bại!
+tank.consortia.myconsortia.frame.LoadEnemyInfoError:Tải thông tin quan hệ thù địch của bang hội thất bại!
+tank.consortia.myconsortia.frame.AlienationConsortiaFrame.inputName:Vui lòng nhập tên nhân vật:
+tank.consortia.myconsortia.frame.AlienationConsortiaFrame.info:Nhắc nhở: Chỉ có thể chuyển nhượng bang hội cho một thành viên trong bang.
+tank.consortia.myconsortia.frame.DeleteMemberFrame.titleText:Xóa thành viên
+tank.consortia.myconsortia.frame.DeleteMemberFrame.inputName:Vui lòng nhập tên nhân vật:
+tank.consortia.myconsortia.frame.DeleteMemberFrame.delete:Bạn không thể xóa thành viên có chức vụ ngang hoặc cao hơn mình.
+tank.consortia.myconsortia.frame.DeleteMemberFrame.success:Thao tác thành công
+tank.consortia.myconsortia.frame.DisbandConsortiaFrame.titleText:Giải tán bang hội
+tank.consortia.myconsortia.frame.DisbandConsortiaFrame.sure:Vui lòng nhập “Disband” vào ô để xác nhận.
+tank.consortia.myconsortia.frame.ExitConsortiaFrame.titleText:Rời bang hội
+tank.consortia.myconsortia.frame.ExitConsortiaFrame.quit:Vui lòng nhập “Quit” vào ô để xác nhận.
+tank.consortia.myconsortia.frame.MyConsortiaAfficheFrame.titleText:Thông báo bang hội
+tank.consortia.myconsortia.frame.MyConsortiaAfficheFrame.long:Nội dung nhập quá dài!
+tank.consortia.myconsortia.frame.MyConsortiaAfficheFrame.input:Nhập nội dung thông báo bang hội!
+tank.consortia.myconsortia.frame.MyConsortiaDeclarationFrame.titleText:Tuyên ngôn bang hội
+tank.consortia.myconsortia.frame.MyConsortiaDeclarationFrame.long:Nội dung nhập quá dài!
+tank.consortia.myconsortia.frame.MyConsortiaDeclarationFrame.input:Vui lòng nhập tuyên ngôn bang hội.
+tank.consortia.myconsortia.frame.MyConsortiaJobItem.null:Tên không được chứa khoảng trắng!
+tank.consortia.myconsortia.frame.MyConsortiaJobItem.diffrent:Các chức vụ khác nhau phải có tên khác nhau.
+tank.consortia.myconsortia.frame.MyConsortiaJobItem.duty:Tên chức vụ chứa ký tự không hợp lệ!
+tank.consortia.myconsortia.frame.MyConsortiaRightsFrame.titleText:Quyền quản lý
+tank.consortia.myconsortia.frame.MyConsortiaTax.titleText:Đóng góp cho bang hội
+tank.consortia.myconsortia.frame.MyConsortiaTax.money:Hiện bạn có {0} phiếu. Nhập số lượng muốn đóng góp.
+tank.consortia.myconsortia.frame.MyConsortiaTax.input:Số phiếu đóng góp phải lớn hơn hoặc bằng 2.
+tank.consortia.myconsortia.frame.MyConsortiaTax.info:Nhắc nhở
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.titleText:Cấp bang hội
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.okLabel:Tăng cấp
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.sure:Bạn có chắc muốn tăng cấp bang hội không?
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.gold:Không đủ vàng!
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.explainTxt:Bang hội của bạn đã đạt cấp tối đa. Số thành viên tối đa hiện tại là {0}.
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.null:Không có
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.upgrade:Khi bang hội tăng cấp, số thành viên tối đa cũng tăng. Giới hạn hiện tại là {0}.
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.nextLevel:Bang hội cấp {0}, số thành viên tối đa là {1}.
+tank.consortia.myconsortia.frame.RecruitMemberFrame.titleText:Tuyển thành viên
+tank.consortia.myconsortia.frame.RecruitMemberFrame.tipTxt:Vui lòng nhập tên nhân vật:
+tank.consortia.myconsortia.MyConsortiaAuditingApplyList.titleText:Xét duyệt đơn
+tank.consortia.myconsortia.MyConsortiaAuditingApplyList.okLabel:Tuyển thành viên
+tank.consortia.myconsortia.MyConsortiaInfoPane.week:sẽ được trừ khỏi tài sản
+bang hội mỗi tuần.
+tank.consortia.myconsortia.MyConsortiaInfoPane.time:Lần khấu trừ tiếp theo:
+tank.consortia.myconsortia.MyConsortiaView.titleText:Giới thiệu bang hội
+tank.consortia.myconsortia.MyConsortiaMemberInfoItem.offlineTxt:Trực tuyến
+tank.consortia.myconsortia.AtLeastChoose:Vui lòng chọn ít nhất một danh mục.
+tank.manager.ChatManagerII.cannot:Không thể bắt đầu trò chuyện riêng với chính mình!
+tank.manager.ChatManagerII.you:Bạn chưa gia nhập bang hội nào!
+tank.manager.ChatManagerII.now:Bạn hiện không ở trong đội.
+tank.manager.HYellowGlowButtonManager.Error:Tên {0} đã tồn tại.
+tank.manager.PlayerManager.msg:Bang hội bạn từng tham gia đã giải tán.
+tank.manager.PlayerManager.invite:Đã chấp nhận lời mời!
+tank.manager.PlayerManager.success:Bạn đã gia nhập bang hội <{0}>
+tank.manager.PlayerManager.disband:Bang hội bạn từng tham gia đã giải tán.
+tank.manager.PlayerManager.delect:<{0}> đã trục xuất bạn khỏi bang hội.
+tank.manager.PlayerManager.leave:Bạn đã rời bang hội.
+tank.manager.PlayerManager.upgrade:Chúc mừng! Bang hội của bạn đã tăng lên cấp {0}, số thành viên tối đa hiện là {1}.
+tank.manager.PlayerManager.up:đã tăng lên cấp
+tank.manager.PlayerManager.upsuccess:Thăng chức thành viên thành công!
+tank.manager.PlayerManager.upfalse:Thăng chức thành viên thất bại!
+tank.manager.PlayerManager.downsuccess:Giáng chức thành viên thành công!
+tank.manager.PlayerManager.downfalse:Giáng chức thành viên thất bại!
+tank.manager.PlayerManager.consortia:{0} đã trục xuất {1} khỏi bang hội
+tank.manager.PlayerManager.leaveconsortia:<{0}> đã rời bang hội
+tank.menu.RightMenuPanel.btnChat.label:Đã hủy
+tank.view.bagII.KeySetFrame.titleText:Cài đặt phím tắt
+tank.view.bagII.KeySetFrame.autocheck:Tự động điền
+tank.view.bagII.KeySetFrame.autocheck.tips:Khi bật chức năng này, hệ thống sẽ tự động chọn các phím tắt còn trống.
+tank.view.ChannelList.FastMenu.titleText:Bỏ qua (T)
+tank.view.chat.ChannelListSelectView.big:Loa lớn
+tank.view.chat.ChannelListSelectView.small:Loa nhỏ
+tank.view.chat.ChannelListSelectView.private:Trò chuyện riêng
 tank.view.chat.ChannelListSelectView.consortia:Sociedade
 tank.view.chat.ChannelListSelectView.ream:Equipe
 tank.view.chat.ChannelListSelectView.current:Atual
@@ -1339,7 +1340,7 @@ shop.ShopIIModel.countOver:Este produto esgotou
 tank.view.ChannelList.FastMenu.exit:Fechar
 tank.game.ToolStripView.isExit:Tem certeza que quer sair do combate atual?
 tank.view.im.IMController.shifou:Tem certeza que quer adicioná-lo(a) como amigo?
-tank.consortia.myconsortia.frame.MyConsortiaUpgrade.sure:Tem certeza que quer aumentar o nível da Sociedade?
+tank.consortia.myconsortia.frame.MyConsortiaUpgrade.sure:Bạn có chắc muốn tăng cấp bang hội không?
 church.churchScene.SceneUI.menuClick:Tem certeza de que quer começar a Cerimônia de Casamento?
 tank.consortia.myconsortia.frame.MyConsortiaUpgrade.CONSORTIASHOPGRADE:Tem certeza que quer aumentar o nível do Shopping da Sociedade?
 tank.consortia.myconsortia.frame.MyConsortiaUpgrade.CONSORTIASTOREGRADE:Tem certeza que quer aumentar o nível do depósito da Sociedade?
