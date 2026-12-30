@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 
 export type Locale = "pt-BR" | "en" | "vi";
 
@@ -17,7 +17,7 @@ type Vars = Record<string, string | number>;
 
 /**
  * Tiny i18n. `pt-BR` is the source dictionary (keys are typed from it); `en` is the fallback.
- * Lookup: current locale -> en -> pt-BR -> key. `{name}` placeholders are interpolated.
+ * Lookup: current locale -> pt-BR -> en -> key. `{name}` placeholders are interpolated.
  */
 export function createI18n<K extends string>(dicts: { "pt-BR": Record<K, string>; en: Partial<Record<K, string>>; vi?: Partial<Record<K, string>> }) {
   interface Ctx {
@@ -27,8 +27,8 @@ export function createI18n<K extends string>(dicts: { "pt-BR": Record<K, string>
   }
 
   const translate = (locale: Locale, key: K, vars?: Vars): string => {
-    const table: Partial<Record<K, string>> = dicts[locale];
-    let s = table[key] ?? dicts.en[key] ?? dicts["pt-BR"][key] ?? key;
+    const table: Partial<Record<K, string>> = dicts[locale] ?? {};
+    let s = table[key] ?? dicts["pt-BR"][key] ?? dicts.en[key] ?? key;
     if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, String(v));
     return s;
   };
@@ -36,11 +36,12 @@ export function createI18n<K extends string>(dicts: { "pt-BR": Record<K, string>
   const I18nContext = createContext<Ctx>({
     locale: "vi",
     setLocale: () => {},
-    t: (key, vars) => translate("pt-BR", key, vars),
+    t: (key, vars) => translate("vi", key, vars),
   });
 
   function I18nProvider({ children, defaultLocale = "vi" }: { children: ReactNode; defaultLocale?: Locale }) {
     const [locale, setLocaleState] = useState<Locale>(() => readStoredLocale(defaultLocale));
+    useEffect(() => { document.documentElement.lang = locale; }, [locale]);
     const setLocale = useCallback((l: Locale) => {
       setLocaleState(l);
       try {
@@ -61,7 +62,7 @@ export function createI18n<K extends string>(dicts: { "pt-BR": Record<K, string>
   return { I18nProvider, useI18n, translate };
 }
 
-/** Compact PT-BR / EN switch. */
+/** Compact Vietnamese / PT-BR / English switch. */
 export function LocaleToggle({ locale, onChange }: { locale: Locale; onChange: (l: Locale) => void }) {
   return (
     <div className="inline-flex rounded-lg border border-line p-0.5 text-xs font-semibold" role="group" aria-label="Ngôn ngữ / Language">
