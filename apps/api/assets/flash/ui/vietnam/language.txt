@@ -258,176 +258,176 @@ store.storeTip.chatSubHurt:Hiệu quả giảm sát thương của vật phẩm 
 store.storeTip.clothOpenDefense:Phòng thủ
 store.storeTip.weaponOpenAttack:Tấn công
 store.storeTip.weaponOpenProperty:Thuộc tính
-store.storeTip.OpenDefense:Nova entrada de pérola de defesa ativada!
-store.storeTip.OpenAttack:Nova entrada de pérola de ataque ativada!
-store.storeTip.OpenProperty:Nova entrada de pérola de atributos ativada!
-tank.data.auctionHouse.AuctionGoodsInfo.short:Curto
-tank.data.auctionHouse.AuctionGoodsInfo.middle:Médio
-tank.data.auctionHouse.AuctionGoodsInfo.long:Longo
-tank.data.auctionHouse.AuctionGoodsInfo.very:Longo de mais
-tank.data.channel.ChannelType.current:Atualmente
-tank.data.channel.ChannelType.house:Sociedade
-tank.data.player.SelfInfo.this:Este tipo de item não pode ser usado
-tank.data.player.SelfInfo.object:Este item é de outro sexo, não pode ser usado
-tank.data.player.SelfInfo.need:Você ainda não atingiu o nível mínimo para poder usar este item
-tank.data.EmailInfo.test:República 
-tank.data.EmailInfo.email:E-mail de teste.....
-tank.data.EmailInfo.random:Testes aleatórios
-tank.data.EquipType.weapon:arma
-tank.data.EquipType.head:Chapéu
-tank.data.EquipType.glass:Óculos
-tank.data.EquipType.hair:Cabelo
-tank.data.EquipType.face:Rosto
-tank.data.EquipType.clothing:Roupa
-tank.data.EquipType.eye:Olhos
-tank.data.EquipType.bangle:Bracelete
-tank.data.EquipType.finger:Anel
-tank.data.EquipType.tool:Itens de combate
-tank.data.EquipType.normal:Itens de função
-tank.data.WebSpeedInfo.good:Bom
-tank.data.WebSpeedInfo.find:Fluente
-tank.data.WebSpeedInfo.bad:Ruim
-tank.manager.BallManager.bom:Falha ao carregar informação bomba
-tank.manager.CharTimerManager.say:Para mandar mensagem novamente é preciso um intervalo de 3 segundos
-tank.manager.ChatManager.tool:Você não possui os itens, para poder usar esta função
-tank.manager.ItemManager.loader:Falha ao carregar informação item
-tank.manager.MailManager.email:Falha ao abrir o e-mail, tente novamente mais tarde!
-tank.manager.MailManager.delete:E-mail(s) deletado com sucesso!
-tank.manager.MailManager.false:Falha ao deletar os e-mail(s)!
-tank.manager.MailManager.back:Sucesso ao retornar o e-mail!
-tank.manager.MailManager.return:Falha ao retornar o e-mail!
-tank.manager.MapManager.random:Cenário aleatório
-tank.manager.MapManager.loader:Falha ao carregar as informações do cenário!
-tank.manager.PlayerManager.one:A Sociedade：{0} já aceitou o seu pedido！
-tank.consortia.club.CreatConsortiaFrame.titleText:Criar Sociedade
-tank.manager.PlayerManager.your:A Sociedade que você era membro foi dissolvida!
-tank.manager.PlayerManager.hit:Você foi expulso da Sociedade!
-tank.manager.PlayerManager.hitSuccess: Expulso da sociedade com sucesso
-tank.manager.PlayerManager.come:convidou você para ingressar na Sociedade &lt;{0}&gt;
-tank.manager.PlayerManager.sure:Aceitar
-tank.manager.PlayerManager.refuse:Recusar
-tank.manager.PlayerManager.forbid:{0} impediu você de falar
-tank.manager.RoomManager.type:No momento não possui Salas deste tipo!
-tank.manager.RoomManager.break:Desculpa, não foi possível conectar. Por favor, tente mais tarde!
-tank.manager.RoomManager.false:Desculpa, não foi possível conectar. Por favor, tente mais tarde!
-tank.manager.StateManager.save:Salvar arquivo, para que não seja preciso carregar novamente
-tank.manager.TaskManager.loader:Falha ao carregar a lista de tarefas, tente novamente mais tarde!
-tank.manager.TaskManager.task:A sua lista de tarefas está cheia
-tank.request.LoadServerListAction.server:O servidor está em manutenção, tente mais tarde!
-ddt.UseGoodsFrame.title:abrir
-tank.UseGoodsFrame.number:Por favor, digite a quantidade usada. 
-tank.view.bagII.BreakGoodsView.split:Separar
-tank.view.bagII.BreakGoodsView.num:Quantidade
-tank.view.bagII.BreakGoodsView.number:Quantidade a ser separada
-tank.view.bagII.BreakGoodsView.input:Por favor, insira a quantidade que você quer separar
-tank.view.bagII.BreakGoodsView.right:Quantidade incorreta
-tank.view.bagII.DeleteGoodsBtn.delete:Deletar
-tank.view.bagII.DeleteGoodsBtn.sure:Tem certeza de que quer deletar este item?
-tank.view.bagII.GoodsTipPanel.fire:Ataque
-tank.view.bagII.GoodsTipPanel.recovery:Defesa
-tank.view.bagII.GoodsTipPanel.agility:Agilidade
-tank.view.bagII.GoodsTipPanel.lucky:Sorte
-tank.view.bagII.GoodsTipPanel.need:Nível exigido
-tank.view.bagII.GoodsTipPanel.man:Gênero exigido:Homem
-tank.view.bagII.GoodsTipPanel.woman:Gênero exigido:Mulher
-tank.view.bagII.GoodsTipPanel.display:(Se o fortalecimento fracassar, este equipamento não desaparecerá)
-tank.view.bagII.GoodsTipPanel.may:pode ser fortalecido e passar pelo processo de composição
-tank.view.bagII.GoodsTipPanel.compose:Pode fazer composição
-tank.view.bagII.GoodsTipPanel.strong:Pode ser fortalecido
-tank.view.bagII.GoodsTipPanel.intensify:Fortalecer ao nível {0}
-tank.view.bagII.GoodsTipPanel.he:Composição
-tank.view.bagII.GoodsTipPanel.z:Pedra de Suzaku adiciona ataque
-tank.view.bagII.GoodsTipPanel.x:Pedra de Tartaruga Negra adiciona defesa
-tank.view.bagII.GoodsTipPanel.q:Pedra de Dragão Verde adiciona agilidade
-tank.view.bagII.GoodsTipPanel.b:Pedra de Tigre Branco adiciona sorte
-tank.view.bagII.GoodsTipPanel.use:Terá efeito permanente
-tank.view.bagII.GoodsTipPanel.less:Restante
-tank.view.bagII.GoodsTipPanel.time:Validade 
-tank.view.bagII.GoodsTipPanel.over:Expirou
-tank.view.bagII.GoodsTipPanel.hechengshi:Pedra de Composição
-tank.view.bagII.GoodsTipPanel.qianghuashi:Pedra Fortalecimento
-tank.view.bagII.GoodsTipPanel.renwu:Tarefa
-tank.view.bagII.GoodsTipPanel.bangding:Forma de ser limitado: usar
-tank.view.bagII.GoodsTipPanel.zhuangbei:Forma de ser limitado: equipar
-tank.view.cells.BagCell.detrude:Tem certeza de que quer se desfazer do item?
-tank.view.common.AddPricePanel.xufei2:Tipo de Renovação：
-tank.view.common.AddPricePanel.xu:Renovação
-tank.view.common.AddPricePanel.sure:Tem certeza de que quer deletar este item?
-tank.view.common.AddPricePanel.pay:Confirmar pagamento
-tank.game.ToolStripView.friend:Contato Social(F)
-tank.game.ToolStripView.face:Expressão
-tank.game.ToolStripView.chat:Conversa rápida
-tank.game.ToolStripView.set:Configurações (H)
-tank.game.ToolStripView.exit:Sair
-tank.game.ToolStripView.proplayer1:Mudar para layout vertical (T)
-tank.game.ToolStripView.proplayer2:Mudar para layout horizontal
-tank.game.ToolStripView.suicide:Suicidar
-tank.game.ToolStripView.task:Tarefa (Q)
-tank.roomlist.RoomListIIRoomBtnPanel.createRoom:Criar sala de jogo
-tank.roomlist.RoomListIIRoomBtnPanel.fastjojn:Entrar para um time rapidamente
-tank.roomlist.RoomListIIRoomBtnPanel.fastjojnQj:Canceled
-tank.roomlist.RoomListIIRoomBtnPanel.findRoom:Procurando sala
-tank.roomlist.RoomListIIRoomBtnPanel.waitRoomList:Aguardando a lista das salas de espera 
-tank.roomlist.RoomListIIRoomBtnPanel.allRoom:Lista de todas as salas
-tank.view.common.BellowStripViewII.shop:Centro Comercial
-tank.view.common.BellowStripViewII.bag:Mochila (B)
-tank.view.common.BellowStripViewII.email:Correio (R)
-tank.view.common.BellowStripViewII.back:Voltar
-tank.view.common.BellowStripViewII.shortcut: Clique com o botão esquerdo do mouse para que o \n DDTank fique guardado no ambiente de trabalho.
-tank.view.common.FPSView.biaozhun:Padrão:25FPS\n 
-tank.view.common.FPSView.dangqian:Atualmente:{0} FPS\n
-tank.view.common.FPSView.xingneng:Função:
-FPSView.as.InviteAlertPanel.ruguo:Se não reagir em {0} segundos o sistema tomará como recusado.
-FPSView.as.InviteAlertPanel.ModeLabel:Modo de combate da sala：
-FPSView.as.InviteAlertPanel.name:Nome da Sala：
-FPSView.as.InviteAlertPanel.mode:Modo de combate：
-FPSView.as.InviteAlertPanel.free:Montar time aleatoriamente
-FPSView.as.InviteAlertPanel.duoqi:Canceled
-tank.invite.InviteView.request:Convidar
-FPSView.as.InviteAlertPanel.yaoqingni:convida você a entrar em sua sala de jogo
-FPSView.as.InviteAlertPanel.map:Nome do Cenário：
-FPSView.as.InviteAlertPanel.huihetime:Tempo por rodada：
-FPSView.as.InviteAlertPanel.second:Segundos
-FPSView.as.InviteAlertPanel.nochoice:Ainda não foi escolhido
-tank.view.scenechatII.PrivateChatIIView.privatename:Conversa privada
-tank.view.scenechatII.PrivateChatIIView.nick:Apelido do jogador:
-tank.view.scenechatII.SceneChatIIController.littleb:] Usar pequeno alto-falante para publicar:
-tank.view.scenechatII.SceneChatIIController.bigb:] Usar grande alto-falante para publicar:
+store.storeTip.OpenDefense:Đã mở thuộc tính ngọc phòng thủ mới!
+store.storeTip.OpenAttack:Đã mở thuộc tính ngọc tấn công mới!
+store.storeTip.OpenProperty:Đã mở thuộc tính ngọc mới!
+tank.data.auctionHouse.AuctionGoodsInfo.short:Ngắn
+tank.data.auctionHouse.AuctionGoodsInfo.middle:Trung bình
+tank.data.auctionHouse.AuctionGoodsInfo.long:Dài
+tank.data.auctionHouse.AuctionGoodsInfo.very:Rất dài
+tank.data.channel.ChannelType.current:Hiện tại
+tank.data.channel.ChannelType.house:Bang hội
+tank.data.player.SelfInfo.this:Không thể sử dụng loại vật phẩm này.
+tank.data.player.SelfInfo.object:Vật phẩm này dành cho giới tính khác, không thể sử dụng.
+tank.data.player.SelfInfo.need:Bạn chưa đạt cấp độ tối thiểu để sử dụng vật phẩm này.
+tank.data.EmailInfo.test:Cộng hòa
+tank.data.EmailInfo.email:Email thử nghiệm...
+tank.data.EmailInfo.random:Thử nghiệm ngẫu nhiên
+tank.data.EquipType.weapon:Vũ khí
+tank.data.EquipType.head:Mũ
+tank.data.EquipType.glass:Kính
+tank.data.EquipType.hair:Tóc
+tank.data.EquipType.face:Khuôn mặt
+tank.data.EquipType.clothing:Trang phục
+tank.data.EquipType.eye:Mắt
+tank.data.EquipType.bangle:Vòng tay
+tank.data.EquipType.finger:Nhẫn
+tank.data.EquipType.tool:Vật phẩm chiến đấu
+tank.data.EquipType.normal:Vật phẩm chức năng
+tank.data.WebSpeedInfo.good:Tốt
+tank.data.WebSpeedInfo.find:Mượt
+tank.data.WebSpeedInfo.bad:Kém
+tank.manager.BallManager.bom:Tải thông tin đạn thất bại.
+tank.manager.CharTimerManager.say:Bạn cần chờ 3 giây trước khi gửi tin nhắn tiếp theo.
+tank.manager.ChatManager.tool:Bạn không có vật phẩm để sử dụng chức năng này.
+tank.manager.ItemManager.loader:Tải thông tin vật phẩm thất bại.
+tank.manager.MailManager.email:Mở thư thất bại, vui lòng thử lại sau!
+tank.manager.MailManager.delete:Xóa thư thành công!
+tank.manager.MailManager.false:Xóa thư thất bại!
+tank.manager.MailManager.back:Trả lại thư thành công!
+tank.manager.MailManager.return:Trả lại thư thất bại!
+tank.manager.MapManager.random:Bản đồ ngẫu nhiên
+tank.manager.MapManager.loader:Tải thông tin bản đồ thất bại!
+tank.manager.PlayerManager.one:Bang hội {0} đã chấp nhận lời mời của bạn!
+tank.consortia.club.CreatConsortiaFrame.titleText:Tạo bang hội
+tank.manager.PlayerManager.your:Bang hội mà bạn từng tham gia đã giải tán!
+tank.manager.PlayerManager.hit:Bạn đã bị trục xuất khỏi bang hội!
+tank.manager.PlayerManager.hitSuccess:Trục xuất khỏi bang hội thành công
+tank.manager.PlayerManager.come:đã mời bạn gia nhập bang hội &lt;{0}&gt;
+tank.manager.PlayerManager.sure:Chấp nhận
+tank.manager.PlayerManager.refuse:Từ chối
+tank.manager.PlayerManager.forbid:{0} đã chặn bạn chat
+tank.manager.RoomManager.type:Hiện không có phòng thuộc loại này!
+tank.manager.RoomManager.break:Xin lỗi, không thể kết nối. Vui lòng thử lại sau!
+tank.manager.RoomManager.false:Xin lỗi, không thể kết nối. Vui lòng thử lại sau!
+tank.manager.StateManager.save:Lưu tệp để không phải tải lại.
+tank.manager.TaskManager.loader:Tải danh sách nhiệm vụ thất bại, vui lòng thử lại sau!
+tank.manager.TaskManager.task:Danh sách nhiệm vụ của bạn đã đầy.
+tank.request.LoadServerListAction.server:Máy chủ đang bảo trì, vui lòng thử lại sau!
+ddt.UseGoodsFrame.title:Mở
+tank.UseGoodsFrame.number:Vui lòng nhập số lượng muốn sử dụng.
+tank.view.bagII.BreakGoodsView.split:Tách
+tank.view.bagII.BreakGoodsView.num:Số lượng
+tank.view.bagII.BreakGoodsView.number:Số lượng cần tách
+tank.view.bagII.BreakGoodsView.input:Vui lòng nhập số lượng muốn tách.
+tank.view.bagII.BreakGoodsView.right:Số lượng không hợp lệ
+tank.view.bagII.DeleteGoodsBtn.delete:Xóa
+tank.view.bagII.DeleteGoodsBtn.sure:Bạn có chắc muốn xóa vật phẩm này không?
+tank.view.bagII.GoodsTipPanel.fire:Tấn công
+tank.view.bagII.GoodsTipPanel.recovery:Phòng thủ
+tank.view.bagII.GoodsTipPanel.agility:Nhanh nhẹn
+tank.view.bagII.GoodsTipPanel.lucky:May mắn
+tank.view.bagII.GoodsTipPanel.need:Cấp yêu cầu
+tank.view.bagII.GoodsTipPanel.man:Giới tính yêu cầu: Nam
+tank.view.bagII.GoodsTipPanel.woman:Giới tính yêu cầu: Nữ
+tank.view.bagII.GoodsTipPanel.display:(Nếu cường hóa thất bại, trang bị này sẽ không biến mất)
+tank.view.bagII.GoodsTipPanel.may:Có thể cường hóa và hợp thành
+tank.view.bagII.GoodsTipPanel.compose:Có thể hợp thành
+tank.view.bagII.GoodsTipPanel.strong:Có thể cường hóa
+tank.view.bagII.GoodsTipPanel.intensify:Cường hóa lên cấp {0}
+tank.view.bagII.GoodsTipPanel.he:Hợp thành
+tank.view.bagII.GoodsTipPanel.z:Đá Chu Tước tăng tấn công
+tank.view.bagII.GoodsTipPanel.x:Đá Huyền Vũ tăng phòng thủ
+tank.view.bagII.GoodsTipPanel.q:Đá Thanh Long tăng nhanh nhẹn
+tank.view.bagII.GoodsTipPanel.b:Đá Bạch Hổ tăng may mắn
+tank.view.bagII.GoodsTipPanel.use:Có hiệu lực vĩnh viễn
+tank.view.bagII.GoodsTipPanel.less:Còn lại
+tank.view.bagII.GoodsTipPanel.time:Thời hạn
+tank.view.bagII.GoodsTipPanel.over:Đã hết hạn
+tank.view.bagII.GoodsTipPanel.hechengshi:Đá hợp thành
+tank.view.bagII.GoodsTipPanel.qianghuashi:Đá cường hóa
+tank.view.bagII.GoodsTipPanel.renwu:Nhiệm vụ
+tank.view.bagII.GoodsTipPanel.bangding:Cách khóa: sử dụng
+tank.view.bagII.GoodsTipPanel.zhuangbei:Cách khóa: trang bị
+tank.view.cells.BagCell.detrude:Bạn có chắc muốn bỏ vật phẩm này không?
+tank.view.common.AddPricePanel.xufei2:Loại gia hạn:
+tank.view.common.AddPricePanel.xu:Gia hạn
+tank.view.common.AddPricePanel.sure:Bạn có chắc muốn xóa vật phẩm này không?
+tank.view.common.AddPricePanel.pay:Xác nhận thanh toán
+tank.game.ToolStripView.friend:Bạn bè (F)
+tank.game.ToolStripView.face:Biểu cảm
+tank.game.ToolStripView.chat:Chat nhanh
+tank.game.ToolStripView.set:Cài đặt (H)
+tank.game.ToolStripView.exit:Thoát
+tank.game.ToolStripView.proplayer1:Chuyển sang bố cục dọc (T)
+tank.game.ToolStripView.proplayer2:Chuyển sang bố cục ngang
+tank.game.ToolStripView.suicide:Tự hủy
+tank.game.ToolStripView.task:Nhiệm vụ (Q)
+tank.roomlist.RoomListIIRoomBtnPanel.createRoom:Tạo phòng chơi
+tank.roomlist.RoomListIIRoomBtnPanel.fastjojn:Vào đội nhanh
+tank.roomlist.RoomListIIRoomBtnPanel.fastjojnQj:Đã hủy
+tank.roomlist.RoomListIIRoomBtnPanel.findRoom:Tìm phòng
+tank.roomlist.RoomListIIRoomBtnPanel.waitRoomList:Đang chờ danh sách phòng...
+tank.roomlist.RoomListIIRoomBtnPanel.allRoom:Danh sách tất cả phòng
+tank.view.common.BellowStripViewII.shop:Cửa hàng
+tank.view.common.BellowStripViewII.bag:Túi đồ (B)
+tank.view.common.BellowStripViewII.email:Thư (R)
+tank.view.common.BellowStripViewII.back:Quay lại
+tank.view.common.BellowStripViewII.shortcut:Nhấp chuột trái để đưa DDTank ra màn hình nền.
+tank.view.common.FPSView.biaozhun:Mặc định: 25 FPS
+tank.view.common.FPSView.dangqian:Hiện tại: {0} FPS
+tank.view.common.FPSView.xingneng:Hiệu năng:
+FPSView.as.InviteAlertPanel.ruguo:Nếu không phản hồi trong {0} giây, hệ thống sẽ xem như bạn từ chối.
+FPSView.as.InviteAlertPanel.ModeLabel:Chế độ chiến đấu của phòng:
+FPSView.as.InviteAlertPanel.name:Tên phòng:
+FPSView.as.InviteAlertPanel.mode:Chế độ chiến đấu:
+FPSView.as.InviteAlertPanel.free:Ghép đội ngẫu nhiên
+FPSView.as.InviteAlertPanel.duoqi:Đã hủy
+tank.invite.InviteView.request:Mời
+FPSView.as.InviteAlertPanel.yaoqingni:mời bạn tham gia phòng chơi
+FPSView.as.InviteAlertPanel.map:Tên bản đồ:
+FPSView.as.InviteAlertPanel.huihetime:Thời gian mỗi lượt:
+FPSView.as.InviteAlertPanel.second:Giây
+FPSView.as.InviteAlertPanel.nochoice:Chưa chọn
+tank.view.scenechatII.PrivateChatIIView.privatename:Trò chuyện riêng
+tank.view.scenechatII.PrivateChatIIView.nick:Tên nhân vật:
+tank.view.scenechatII.SceneChatIIController.littleb:] Dùng loa nhỏ để gửi:
+tank.view.scenechatII.SceneChatIIController.bigb:] Dùng loa lớn để gửi:
 tank.view.scenechatII.SceneChatIIController.sys:
 tank.view.scenechatII.SceneChatIIController.sys0:[
-tank.view.scenechatII.SceneChatIIController.say1:Você falou para [
-tank.view.scenechatII.SceneChatIIController.say2:]Você disse a {0}
-.auctionHouse.controller.AuctionHouseController: sussurrou: 
+tank.view.scenechatII.SceneChatIIController.say1:Bạn đã nói với [
+tank.view.scenechatII.SceneChatIIController.say2:] Bạn đã nói với {0}
+.auctionHouse.controller.AuctionHouseController: đã thì thầm: 
 tank.view.scenechatII.SceneChatIIController.say4:[{0}
-tank.view.scenechatII.SceneChatIIFastReply.say1:Olá a todos! Prazer em conhecê-los!
-tank.view.scenechatII.SceneChatIIFastReply.say2:De qual jeito você quer morrer?
-tank.view.scenechatII.SceneChatIIFastReply.say3:Eu vou te ajudar a descobrir o que é ‘dor’!
-tank.view.scenechatII.SceneChatIIFastReply.say4:Nossa como isso aconteceu?Estou chocado!
-tank.view.scenechatII.SceneChatIIFastReply.say5:Vamos dizer que você é bom！Eu ficarei em silêncio! 
-tank.view.scenechatII.SceneChatIIFastReply.say6:É a minha vez agora!
-tank.view.scenechatII.SceneChatIIFastReply.say7:Por sou sempre eu que me machuco?Estou com raiva！
-tank.view.scenechatII.SceneChatIIFastReply.say8:Droga onde foi parar meu tiro?
-tank.view.scenechatII.SceneChatIIFastReply.say9:Estou frio ainda preciso me aquecer!
-tank.view.scenechatII.SceneChatIIFastReply.say10:Desculpa! Minha mão está tremendo!
-tank.view.scenechatII.SceneChatIIFastReply.say11:Na mosca!Parabéns!
-tank.view.scenechatII.SceneChatIIFastReply.say12:Vou te jogar uma praga! Você não vai acertar! Não vai acertar!!
-tank.view.scenechatII.SceneChatIIModel.channel1:Atualmente
-tank.view.scenechatII.SceneChatIIModel.channel2:Sociedade
-tank.view.scenechatII.SceneChatIIModel.channel3:Grande alto-falante
-tank.view.scenechatII.SceneChatIIModel.channel4:Pequena alto-falante
-tank.view.scenechatII.SceneChatIIModel.channel5:Equipe
-tank.view.scenechatII.SceneChatIIView.send:Enviar informações
-tank.view.scenechatII.SceneChatIIView.fast:Resposta rápida
-tank.view.scenechatII.SceneChatIIView.face:Expressão
-tank.view.im.AddFriendFrame.add:+Amigo
-tank.view.im.AddFriendFrame.name:Insira o apelido
-tank.view.im.AddFriendFrame.qingwrite:Por favor, insira o apelido do jogador
-tank.view.im.IMConsortiaList.online:Disponível
-tank.view.im.IMConsortiaList.zhanli:Ausente
-tank.view.im.IMConsortiaList.dengji:Nível da Sociedade：
-tank.view.im.IMConsortiaList.paiming:Ranking da sua Sociedade：
-tank.view.im.IMController.yitianjia:Seu amigo {0} foi adicionado com sucesso. Deseja iniciar uma conversa privada?
-tank.view.im.IMController.hi:[{0}] te adicionou como amigo(a).Deseja adicioná-lo(la) à sua lista de amigos? 
+tank.view.scenechatII.SceneChatIIFastReply.say1:Xin chào mọi người! Rất vui được gặp các bạn!
+tank.view.scenechatII.SceneChatIIFastReply.say2:Bạn muốn chết theo cách nào?
+tank.view.scenechatII.SceneChatIIFastReply.say3:Tôi sẽ cho bạn biết thế nào là đau đớn!
+tank.view.scenechatII.SceneChatIIFastReply.say4:Chuyện gì vừa xảy ra vậy? Tôi thật sự sốc!
+tank.view.scenechatII.SceneChatIIFastReply.say5:Coi như bạn giỏi! Tôi im lặng đây!
+tank.view.scenechatII.SceneChatIIFastReply.say6:Đến lượt tôi rồi!
+tank.view.scenechatII.SceneChatIIFastReply.say7:Sao lúc nào người bị thương cũng là tôi? Tức quá!
+tank.view.scenechatII.SceneChatIIFastReply.say8:Chết tiệt, đạn của tôi bay đi đâu rồi?
+tank.view.scenechatII.SceneChatIIFastReply.say9:Tôi vẫn còn lạnh, phải khởi động thêm!
+tank.view.scenechatII.SceneChatIIFastReply.say10:Xin lỗi! Tay tôi đang run!
+tank.view.scenechatII.SceneChatIIFastReply.say11:Trúng đích rồi! Chúc mừng!
+tank.view.scenechatII.SceneChatIIFastReply.say12:Tôi nguyền rủa bạn! Bắn trượt đi! Bắn trượt đi!!
+tank.view.scenechatII.SceneChatIIModel.channel1:Hiện tại
+tank.view.scenechatII.SceneChatIIModel.channel2:Bang hội
+tank.view.scenechatII.SceneChatIIModel.channel3:Loa lớn
+tank.view.scenechatII.SceneChatIIModel.channel4:Loa nhỏ
+tank.view.scenechatII.SceneChatIIModel.channel5:Đội
+tank.view.scenechatII.SceneChatIIView.send:Gửi tin nhắn
+tank.view.scenechatII.SceneChatIIView.fast:Trả lời nhanh
+tank.view.scenechatII.SceneChatIIView.face:Biểu cảm
+tank.view.im.AddFriendFrame.add:+Bạn bè
+tank.view.im.AddFriendFrame.name:Nhập tên nhân vật
+tank.view.im.AddFriendFrame.qingwrite:Vui lòng nhập tên nhân vật muốn kết bạn
+tank.view.im.IMConsortiaList.online:Trực tuyến
+tank.view.im.IMConsortiaList.zhanli:Vắng mặt
+tank.view.im.IMConsortiaList.dengji:Cấp bang hội:
+tank.view.im.IMConsortiaList.paiming:Xếp hạng bang hội của bạn:
+tank.view.im.IMController.yitianjia:Đã kết bạn thành công với {0}. Bạn có muốn bắt đầu trò chuyện riêng không?
+tank.view.im.IMController.hi:[{0}] đã thêm bạn làm bạn bè. Bạn có muốn kết bạn lại không?
 tank.auctionHouse.controller.AuctionHouseController:Estes itens não existem
 tank.view.im.IMController.chongfu:Você não pode adicionar o mesmo amigo mais de uma vez.
 tank.view.im.IMController.friend:Já te adicionou como amigo(a).
@@ -517,7 +517,7 @@ tank.room.PickupPanel.ChangeStyle:No momento não há Sociedades disponíveis!<b
 tank.consortia.club.consortiaList:Lista de Sociedades
 tank.consortia.club.searchTxt:Insira o nome da Sociedade
 tank.consortia.club.text:Esse cara é muito preguiçoso, não escreveu nada!
-tank.consortia.club.CreatConsortiaFrame.titleText:Criar Sociedade
+tank.consortia.club.CreatConsortiaFrame.titleText:Tạo bang hội
 tank.consortia.club.CreatConsortiaFrame.inputPlease:Insira o nome da Sociedade que você quer criar
 tank.consortia.club.CreatConsortiaFrame.yourGrade:O seu nível é menor de 12
 tank.consortia.consortiadiplomatism.ConsortiaDiplomatismView.searchTxt:Insira o nome da Sociedade
